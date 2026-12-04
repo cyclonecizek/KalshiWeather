@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T18:23:10.217051+00:00",
+ "generated_at": "2026-12-04T21:34:19.856039+00:00",
  "model_version": "2",
  "selection": "Latest snapshot within 6 hours before each fixed reporting-hour cutoff",
  "cutoffs": {
@@ -91,10 +91,10 @@
    "city": "Atlanta",
    "kind": "rain",
    "horizon": "day_ahead",
-   "n": 72,
-   "brier": 0.06881727497840939,
-   "market_brier": 0.04996631944444444,
-   "log_loss": 0.21596067931851246,
+   "n": 73,
+   "brier": 0.06821025614604978,
+   "market_brier": 0.0492986301369863,
+   "log_loss": 0.2153344136652543,
    "bias": null,
    "mae": null,
    "actual_temperature_n": 0,
@@ -108,9 +108,9 @@
     },
     {
      "bin": 1,
-     "n": 8,
-     "forecast": 0.15995557193009408,
-     "observed": 0.125
+     "n": 9,
+     "forecast": 0.1595761095832729,
+     "observed": 0.1111111111111111
     },
     {
      "bin": 2,
@@ -161,9 +161,9 @@
      "observed": 1
     }
    ],
-   "distinct_dates": 72,
+   "distinct_dates": 73,
    "effective_sample_note": "Descriptive scores; observations within and across dates may be correlated.",
-   "brier_skill": -0.37727324612981694
+   "brier_skill": -0.3836136208351768
   },
   {
    "city": "Atlanta",
@@ -1093,10 +1093,10 @@
    "city": "Austin",
    "kind": "rain",
    "horizon": "morning",
-   "n": 70,
-   "brier": 0.0710415383977958,
-   "market_brier": 0.035363928571428574,
-   "log_loss": 0.23318520257956757,
+   "n": 71,
+   "brier": 0.07144251691017586,
+   "market_brier": 0.03486619718309859,
+   "log_loss": 0.23523891719397277,
    "bias": null,
    "mae": null,
    "actual_temperature_n": 0,
@@ -1140,9 +1140,9 @@
     },
     {
      "bin": 6,
-     "n": 2,
-     "forecast": 0.6407081934402115,
-     "observed": 0
+     "n": 3,
+     "forecast": 0.6553209083423085,
+     "observed": 0.3333333333333333
     },
     {
      "bin": 7,
@@ -1163,9 +1163,9 @@
      "observed": 1
     }
    ],
-   "distinct_dates": 70,
+   "distinct_dates": 71,
    "effective_sample_note": "Descriptive scores; observations within and across dates may be correlated.",
-   "brier_skill": -1.008870090728327
+   "brier_skill": -1.049048152139966
   },
   {
    "city": "Austin",
@@ -1369,38 +1369,38 @@
    "city": "Austin",
    "kind": "temperature",
    "horizon": "morning",
-   "n": 70,
-   "brier": 0.8295655540403014,
-   "market_brier": 0.5097354031095058,
-   "log_loss": 1.6824400406664732,
-   "bias": 1.8697380952380969,
-   "mae": 2.2350952380952394,
-   "actual_temperature_n": 70,
-   "coverage80": 0.6285714285714286,
+   "n": 71,
+   "brier": 0.8335513549443486,
+   "market_brier": 0.520456620534411,
+   "log_loss": 1.6969647295868941,
+   "bias": 1.9087206572769968,
+   "mae": 2.2689319248826303,
+   "actual_temperature_n": 71,
+   "coverage80": 0.6197183098591549,
    "reliability": [
     {
      "bin": 0,
-     "n": 185,
-     "forecast": 0.01839586750074083,
-     "observed": 0.07567567567567568
+     "n": 187,
+     "forecast": 0.018554080986472293,
+     "observed": 0.08021390374331551
     },
     {
      "bin": 1,
-     "n": 67,
-     "forecast": 0.153514598069474,
-     "observed": 0.208955223880597
+     "n": 69,
+     "forecast": 0.15418007288359095,
+     "observed": 0.2028985507246377
     },
     {
      "bin": 2,
-     "n": 81,
-     "forecast": 0.2459050056428796,
-     "observed": 0.24691358024691357
+     "n": 82,
+     "forecast": 0.24560982212942717,
+     "observed": 0.24390243902439024
     },
     {
      "bin": 3,
-     "n": 49,
-     "forecast": 0.34737353329938064,
-     "observed": 0.30612244897959184
+     "n": 50,
+     "forecast": 0.3476055711796718,
+     "observed": 0.3
     },
     {
      "bin": 4,
@@ -1433,9 +1433,9 @@
      "observed": 1
     }
    ],
-   "distinct_dates": 70,
+   "distinct_dates": 71,
    "effective_sample_note": "Descriptive scores; observations within and across dates may be correlated.",
-   "brier_skill": -0.6274434716124413
+   "brier_skill": -0.6015770038402974
   },
   {
    "city": "Austin",
@@ -1675,32 +1675,32 @@
    "city": "Austin",
    "kind": "temperature_low",
    "horizon": "morning",
-   "n": 58,
-   "brier": 0.8710471295051924,
-   "market_brier": 0.46890250730465943,
-   "log_loss": 3.684226097094008,
-   "bias": -1.6962931034482769,
-   "mae": 1.8603448275862073,
-   "actual_temperature_n": 58,
-   "coverage80": 0.2413793103448276,
+   "n": 59,
+   "brier": 0.8721529365765897,
+   "market_brier": 0.4808790591208267,
+   "log_loss": 3.651737062674321,
+   "bias": -1.6777118644067808,
+   "mae": 1.838983050847458,
+   "actual_temperature_n": 59,
+   "coverage80": 0.2542372881355932,
    "reliability": [
     {
      "bin": 0,
-     "n": 252,
-     "forecast": 0.004366757071243482,
-     "observed": 0.07936507936507936
+     "n": 254,
+     "forecast": 0.004508767673115287,
+     "observed": 0.07874015748031496
     },
     {
      "bin": 1,
-     "n": 15,
-     "forecast": 0.15066816770441072,
-     "observed": 0.4
+     "n": 17,
+     "forecast": 0.14986966445900443,
+     "observed": 0.4117647058823529
     },
     {
      "bin": 2,
-     "n": 7,
-     "forecast": 0.2513119781990649,
-     "observed": 0.14285714285714285
+     "n": 8,
+     "forecast": 0.252460556924458,
+     "observed": 0.125
     },
     {
      "bin": 3,
@@ -1710,9 +1710,9 @@
     },
     {
      "bin": 4,
-     "n": 7,
-     "forecast": 0.43574261895281075,
-     "observed": 0.2857142857142857
+     "n": 8,
+     "forecast": 0.43214146717657825,
+     "observed": 0.25
     },
     {
      "bin": 5,
@@ -1745,9 +1745,9 @@
      "observed": 0.6296296296296297
     }
    ],
-   "distinct_dates": 58,
+   "distinct_dates": 59,
    "effective_sample_note": "Descriptive scores; observations within and across dates may be correlated.",
-   "brier_skill": -0.8576294985329391
+   "brier_skill": -0.8136637893342964
   },
   {
    "city": "Boston",
@@ -1831,10 +1831,10 @@
    "city": "Boston",
    "kind": "rain",
    "horizon": "day_ahead",
-   "n": 72,
-   "brier": 0.06362084963562238,
-   "market_brier": 0.05063090277777778,
-   "log_loss": 0.22553714723874968,
+   "n": 73,
+   "brier": 0.06275257080593828,
+   "market_brier": 0.049937671232876714,
+   "log_loss": 0.22265989686785576,
    "bias": null,
    "mae": null,
    "actual_temperature_n": 0,
@@ -1842,9 +1842,9 @@
    "reliability": [
     {
      "bin": 0,
-     "n": 38,
-     "forecast": 0.02614930048123025,
-     "observed": 0.02631578947368421
+     "n": 39,
+     "forecast": 0.025873123447543906,
+     "observed": 0.02564102564102564
     },
     {
      "bin": 1,
@@ -1901,9 +1901,9 @@
      "observed": 1
     }
    ],
-   "distinct_dates": 72,
+   "distinct_dates": 73,
    "effective_sample_note": "Descriptive scores; observations within and across dates may be correlated.",
-   "brier_skill": -0.2565616282778582
+   "brier_skill": -0.25661788498909455
   },
   {
    "city": "Boston",
@@ -2875,10 +2875,10 @@
    "city": "Chicago",
    "kind": "rain",
    "horizon": "morning",
-   "n": 70,
-   "brier": 0.04260846233159544,
-   "market_brier": 0.02037357142857143,
-   "log_loss": 0.15362329610025305,
+   "n": 71,
+   "brier": 0.04417150110650428,
+   "market_brier": 0.020089788732394365,
+   "log_loss": 0.1584654047577458,
    "bias": null,
    "mae": null,
    "actual_temperature_n": 0,
@@ -2904,8 +2904,8 @@
     },
     {
      "bin": 3,
-     "n": 1,
-     "forecast": 0.36899129967779587,
+     "n": 2,
+     "forecast": 0.38044476016484646,
      "observed": 0
     },
     {
@@ -2945,9 +2945,9 @@
      "observed": 1
     }
    ],
-   "distinct_dates": 70,
+   "distinct_dates": 71,
    "effective_sample_note": "Descriptive scores; observations within and across dates may be correlated.",
-   "brier_skill": -1.0913595086152794
+   "brier_skill": -1.1987041125663338
   },
   {
    "city": "Chicago",
@@ -3151,20 +3151,20 @@
    "city": "Chicago",
    "kind": "temperature",
    "horizon": "morning",
-   "n": 70,
-   "brier": 0.7982997079738845,
-   "market_brier": 0.5445435393505694,
-   "log_loss": 1.6461649436452208,
-   "bias": 1.7432380952380946,
-   "mae": 2.0069047619047624,
-   "actual_temperature_n": 70,
-   "coverage80": 0.5857142857142857,
+   "n": 71,
+   "brier": 0.8079298065891088,
+   "market_brier": 0.5415351214098039,
+   "log_loss": 1.6671279898154139,
+   "bias": 1.7685093896713606,
+   "mae": 2.0284624413145544,
+   "actual_temperature_n": 71,
+   "coverage80": 0.5774647887323944,
    "reliability": [
     {
      "bin": 0,
-     "n": 203,
-     "forecast": 0.01588710176215545,
-     "observed": 0.054187192118226604
+     "n": 207,
+     "forecast": 0.015809899580707987,
+     "observed": 0.057971014492753624
     },
     {
      "bin": 1,
@@ -3174,9 +3174,9 @@
     },
     {
      "bin": 2,
-     "n": 57,
-     "forecast": 0.2562786303671456,
-     "observed": 0.2807017543859649
+     "n": 58,
+     "forecast": 0.25596150749738267,
+     "observed": 0.27586206896551724
     },
     {
      "bin": 3,
@@ -3204,9 +3204,9 @@
     },
     {
      "bin": 7,
-     "n": 2,
-     "forecast": 0.7342500752933788,
-     "observed": 0.5
+     "n": 3,
+     "forecast": 0.7276823637256217,
+     "observed": 0.3333333333333333
     },
     {
      "bin": 9,
@@ -3215,9 +3215,9 @@
      "observed": 1
     }
    ],
-   "distinct_dates": 70,
+   "distinct_dates": 71,
    "effective_sample_note": "Descriptive scores; observations within and across dates may be correlated.",
-   "brier_skill": -0.46599794192021515
+   "brier_skill": -0.4919250380026823
   },
   {
    "city": "Chicago",
@@ -3457,20 +3457,20 @@
    "city": "Chicago",
    "kind": "temperature_low",
    "horizon": "morning",
-   "n": 58,
-   "brier": 0.5746448445557014,
-   "market_brier": 0.3430919817491878,
-   "log_loss": 1.0046375423064655,
-   "bias": -0.7158764367816093,
-   "mae": 1.2421408045977003,
-   "actual_temperature_n": 58,
-   "coverage80": 0.6206896551724138,
+   "n": 59,
+   "brier": 0.5682260975584785,
+   "market_brier": 0.3390111679583337,
+   "log_loss": 0.9940968654900637,
+   "bias": -0.703954802259887,
+   "mae": 1.2212994350282478,
+   "actual_temperature_n": 59,
+   "coverage80": 0.6271186440677966,
    "reliability": [
     {
      "bin": 0,
-     "n": 207,
-     "forecast": 0.009236380162449176,
-     "observed": 0.01932367149758454
+     "n": 211,
+     "forecast": 0.00910994530182933,
+     "observed": 0.018957345971563982
     },
     {
      "bin": 1,
@@ -3486,9 +3486,9 @@
     },
     {
      "bin": 3,
-     "n": 24,
-     "forecast": 0.3506117442131664,
-     "observed": 0.3333333333333333
+     "n": 25,
+     "forecast": 0.3488968909002411,
+     "observed": 0.32
     },
     {
      "bin": 4,
@@ -3504,9 +3504,9 @@
     },
     {
      "bin": 6,
-     "n": 7,
-     "forecast": 0.6421040763775299,
-     "observed": 0.42857142857142855
+     "n": 8,
+     "forecast": 0.6470900447742082,
+     "observed": 0.5
     },
     {
      "bin": 7,
@@ -3527,9 +3527,9 @@
      "observed": 1
     }
    ],
-   "distinct_dates": 58,
+   "distinct_dates": 59,
    "effective_sample_note": "Descriptive scores; observations within and across dates may be correlated.",
-   "brier_skill": -0.6749002457766176
+   "brier_skill": -0.6761279605641681
   },
   {
    "city": "Dallas",
@@ -3769,10 +3769,10 @@
    "city": "Dallas",
    "kind": "rain",
    "horizon": "morning",
-   "n": 70,
-   "brier": 0.04393200494839154,
-   "market_brier": 0.026567857142857143,
-   "log_loss": 0.15665762052973428,
+   "n": 71,
+   "brier": 0.04342213609345718,
+   "market_brier": 0.026194014084507045,
+   "log_loss": 0.15574746022741986,
    "bias": null,
    "mae": null,
    "actual_temperature_n": 0,
@@ -3834,14 +3834,14 @@
     },
     {
      "bin": 9,
-     "n": 2,
-     "forecast": 0.9843753060196421,
+     "n": 3,
+     "forecast": 0.960274236115037,
      "observed": 1
     }
    ],
-   "distinct_dates": 70,
+   "distinct_dates": 71,
    "effective_sample_note": "Descriptive scores; observations within and across dates may be correlated.",
-   "brier_skill": -0.6535772799502126
+   "brier_skill": -0.6577121762769471
   },
   {
    "city": "Dallas",
@@ -4045,32 +4045,32 @@
    "city": "Dallas",
    "kind": "temperature",
    "horizon": "morning",
-   "n": 70,
-   "brier": 0.8174528462794355,
-   "market_brier": 0.46299107836218323,
-   "log_loss": 1.6831395062927779,
-   "bias": 2.0460833333333337,
-   "mae": 2.1700833333333343,
-   "actual_temperature_n": 70,
-   "coverage80": 0.6428571428571429,
+   "n": 71,
+   "brier": 0.8117826284265198,
+   "market_brier": 0.45848416176553275,
+   "log_loss": 1.671020632601838,
+   "bias": 1.945786384976526,
+   "mae": 2.2109976525821606,
+   "actual_temperature_n": 71,
+   "coverage80": 0.6338028169014085,
    "reliability": [
     {
      "bin": 0,
-     "n": 205,
-     "forecast": 0.017187606134734554,
-     "observed": 0.05365853658536585
+     "n": 207,
+     "forecast": 0.017215946730565444,
+     "observed": 0.05314009661835749
     },
     {
      "bin": 1,
-     "n": 55,
-     "forecast": 0.15477433731389453,
-     "observed": 0.2909090909090909
+     "n": 57,
+     "forecast": 0.15426614372661285,
+     "observed": 0.2807017543859649
     },
     {
      "bin": 2,
-     "n": 65,
-     "forecast": 0.2469686745906446,
-     "observed": 0.24615384615384617
+     "n": 66,
+     "forecast": 0.24686206316250872,
+     "observed": 0.24242424242424243
     },
     {
      "bin": 3,
@@ -4080,9 +4080,9 @@
     },
     {
      "bin": 4,
-     "n": 23,
-     "forecast": 0.44023004206806704,
-     "observed": 0.13043478260869565
+     "n": 24,
+     "forecast": 0.44018897047802796,
+     "observed": 0.16666666666666666
     },
     {
      "bin": 5,
@@ -4115,9 +4115,9 @@
      "observed": 0.6666666666666666
     }
    ],
-   "distinct_dates": 70,
+   "distinct_dates": 71,
    "effective_sample_note": "Descriptive scores; observations within and across dates may be correlated.",
-   "brier_skill": -0.7655909249291584
+   "brier_skill": -0.7705794357224989
   },
   {
    "city": "Dallas",
@@ -4345,26 +4345,26 @@
    "city": "Dallas",
    "kind": "temperature_low",
    "horizon": "morning",
-   "n": 58,
-   "brier": 0.6779545302942408,
-   "market_brier": 0.35204001045388905,
-   "log_loss": 1.8548538350313537,
-   "bias": -1.1294971264367817,
-   "mae": 1.4839798850574715,
-   "actual_temperature_n": 58,
-   "coverage80": 0.5517241379310345,
+   "n": 59,
+   "brier": 0.6923182039262507,
+   "market_brier": 0.3560380176948931,
+   "log_loss": 1.9164489585911,
+   "bias": -1.1886158192090397,
+   "mae": 1.5370903954802262,
+   "actual_temperature_n": 59,
+   "coverage80": 0.5423728813559322,
    "reliability": [
     {
      "bin": 0,
-     "n": 234,
-     "forecast": 0.007895941275948518,
-     "observed": 0.05982905982905983
+     "n": 237,
+     "forecast": 0.007813445391246648,
+     "observed": 0.06329113924050633
     },
     {
      "bin": 1,
-     "n": 21,
-     "forecast": 0.14956110686390478,
-     "observed": 0.19047619047619047
+     "n": 23,
+     "forecast": 0.14944033142698954,
+     "observed": 0.17391304347826086
     },
     {
      "bin": 2,
@@ -4392,9 +4392,9 @@
     },
     {
      "bin": 6,
-     "n": 11,
-     "forecast": 0.6319990454815438,
-     "observed": 0.36363636363636365
+     "n": 12,
+     "forecast": 0.6376257352053935,
+     "observed": 0.3333333333333333
     },
     {
      "bin": 7,
@@ -4415,9 +4415,9 @@
      "observed": 0.8125
     }
    ],
-   "distinct_dates": 58,
+   "distinct_dates": 59,
    "effective_sample_note": "Descriptive scores; observations within and across dates may be correlated.",
-   "brier_skill": -0.9257882915642077
+   "brier_skill": -0.9445063996495253
   },
   {
    "city": "Denver",
@@ -4657,10 +4657,10 @@
    "city": "Denver",
    "kind": "rain",
    "horizon": "morning",
-   "n": 65,
-   "brier": 0.07745313057584292,
-   "market_brier": 0.07025076923076923,
-   "log_loss": 0.24592217325814758,
+   "n": 66,
+   "brier": 0.07628114928980281,
+   "market_brier": 0.06918674242424243,
+   "log_loss": 0.24235015736287308,
    "bias": null,
    "mae": null,
    "actual_temperature_n": 0,
@@ -4722,14 +4722,14 @@
     },
     {
      "bin": 9,
-     "n": 1,
-     "forecast": 0.9315942983124192,
+     "n": 2,
+     "forecast": 0.9607383524317783,
      "observed": 1
     }
    ],
-   "distinct_dates": 65,
+   "distinct_dates": 66,
    "effective_sample_note": "Descriptive scores; observations within and across dates may be correlated.",
-   "brier_skill": -0.1025235940323217
+   "brier_skill": -0.1025399753909293
   },
   {
    "city": "Denver",
@@ -4939,26 +4939,26 @@
    "city": "Denver",
    "kind": "temperature",
    "horizon": "morning",
-   "n": 66,
-   "brier": 0.7729186822150704,
-   "market_brier": 0.5409201140672135,
-   "log_loss": 1.5649317413967891,
-   "bias": 1.3366035353535348,
-   "mae": 2.0220580808080806,
-   "actual_temperature_n": 66,
-   "coverage80": 0.7575757575757576,
+   "n": 67,
+   "brier": 0.762200257975571,
+   "market_brier": 0.5350706528530388,
+   "log_loss": 1.5446723890038778,
+   "bias": 1.3280348258706463,
+   "mae": 2.0032587064676615,
+   "actual_temperature_n": 67,
+   "coverage80": 0.7611940298507462,
    "reliability": [
     {
      "bin": 0,
-     "n": 162,
-     "forecast": 0.02890448636069517,
-     "observed": 0.030864197530864196
+     "n": 166,
+     "forecast": 0.028569429441362305,
+     "observed": 0.030120481927710843
     },
     {
      "bin": 1,
-     "n": 98,
-     "forecast": 0.15691440026532844,
-     "observed": 0.2755102040816326
+     "n": 99,
+     "forecast": 0.15661660895353102,
+     "observed": 0.2727272727272727
     },
     {
      "bin": 2,
@@ -4991,15 +4991,21 @@
      "observed": 0.6666666666666666
     },
     {
+     "bin": 8,
+     "n": 1,
+     "forecast": 0.8125684427690898,
+     "observed": 1
+    },
+    {
      "bin": 9,
      "n": 2,
      "forecast": 0.9838457260989806,
      "observed": 1
     }
    ],
-   "distinct_dates": 66,
+   "distinct_dates": 67,
    "effective_sample_note": "Descriptive scores; observations within and across dates may be correlated.",
-   "brier_skill": -0.42889617545083425
+   "brier_skill": -0.42448525986513985
   },
   {
    "city": "Denver",
@@ -5215,20 +5221,20 @@
    "city": "Denver",
    "kind": "temperature_low",
    "horizon": "morning",
-   "n": 54,
-   "brier": 0.6664114963726614,
-   "market_brier": 0.49560497027700373,
-   "log_loss": 1.6101280048794526,
-   "bias": -0.07564814814814863,
-   "mae": 1.7457407407407408,
-   "actual_temperature_n": 54,
-   "coverage80": 0.7037037037037037,
+   "n": 55,
+   "brier": 0.6654801230062809,
+   "market_brier": 0.49810652088570984,
+   "log_loss": 1.601218048555982,
+   "bias": -0.0801818181818187,
+   "mae": 1.719909090909091,
+   "actual_temperature_n": 55,
+   "coverage80": 0.7090909090909091,
    "reliability": [
     {
      "bin": 0,
-     "n": 151,
-     "forecast": 0.01394720027458002,
-     "observed": 0.033112582781456956
+     "n": 154,
+     "forecast": 0.014497153147301284,
+     "observed": 0.032467532467532464
     },
     {
      "bin": 1,
@@ -5238,15 +5244,15 @@
     },
     {
      "bin": 2,
-     "n": 35,
-     "forecast": 0.2447461831948189,
-     "observed": 0.2857142857142857
+     "n": 36,
+     "forecast": 0.24437282695721144,
+     "observed": 0.2777777777777778
     },
     {
      "bin": 3,
-     "n": 23,
-     "forecast": 0.34333128034651617,
-     "observed": 0.13043478260869565
+     "n": 25,
+     "forecast": 0.34155118984424426,
+     "observed": 0.16
     },
     {
      "bin": 4,
@@ -5285,9 +5291,9 @@
      "observed": 0.6666666666666666
     }
    ],
-   "distinct_dates": 54,
+   "distinct_dates": 55,
    "effective_sample_note": "Descriptive scores; observations within and across dates may be correlated.",
-   "brier_skill": -0.34464248007882237
+   "brier_skill": -0.33601969679689225
   },
   {
    "city": "Houston",
@@ -5527,10 +5533,10 @@
    "city": "Houston",
    "kind": "rain",
    "horizon": "morning",
-   "n": 70,
-   "brier": 0.10201534249075574,
-   "market_brier": 0.07929,
-   "log_loss": 0.3120442754232456,
+   "n": 71,
+   "brier": 0.10068165343662293,
+   "market_brier": 0.07817359154929578,
+   "log_loss": 0.3089093136953661,
    "bias": null,
    "mae": null,
    "actual_temperature_n": 0,
@@ -5586,14 +5592,14 @@
     },
     {
      "bin": 9,
-     "n": 1,
-     "forecast": 0.9751763848269831,
+     "n": 2,
+     "forecast": 0.9447997020003959,
      "observed": 1
     }
    ],
-   "distinct_dates": 70,
+   "distinct_dates": 71,
    "effective_sample_note": "Descriptive scores; observations within and across dates may be correlated.",
-   "brier_skill": -0.28661044886815157
+   "brier_skill": -0.28792411147099095
   },
   {
    "city": "Houston",
@@ -5791,32 +5797,32 @@
    "city": "Houston",
    "kind": "temperature",
    "horizon": "morning",
-   "n": 70,
-   "brier": 0.6993051386626323,
-   "market_brier": 0.5039940809840794,
-   "log_loss": 1.340922644687222,
-   "bias": 1.1741785714285706,
-   "mae": 1.6867023809523802,
-   "actual_temperature_n": 70,
-   "coverage80": 0.7714285714285715,
+   "n": 71,
+   "brier": 0.6992707432722891,
+   "market_brier": 0.5085883990552447,
+   "log_loss": 1.3409578314906694,
+   "bias": 1.1858098591549289,
+   "mae": 1.6911150234741776,
+   "actual_temperature_n": 71,
+   "coverage80": 0.7746478873239436,
    "reliability": [
     {
      "bin": 0,
-     "n": 175,
-     "forecast": 0.0250798273860723,
-     "observed": 0.02857142857142857
+     "n": 176,
+     "forecast": 0.025059871305923492,
+     "observed": 0.028409090909090908
     },
     {
      "bin": 1,
-     "n": 81,
-     "forecast": 0.15463093610427944,
-     "observed": 0.1111111111111111
+     "n": 84,
+     "forecast": 0.1541013878201393,
+     "observed": 0.10714285714285714
     },
     {
      "bin": 2,
-     "n": 85,
-     "forecast": 0.25214359175492823,
-     "observed": 0.29411764705882354
+     "n": 87,
+     "forecast": 0.2527727240165971,
+     "observed": 0.2988505747126437
     },
     {
      "bin": 3,
@@ -5855,9 +5861,9 @@
      "observed": 1
     }
    ],
-   "distinct_dates": 70,
+   "distinct_dates": 71,
    "effective_sample_note": "Descriptive scores; observations within and across dates may be correlated.",
-   "brier_skill": -0.38752649098020386
+   "brier_skill": -0.3749246828501329
   },
   {
    "city": "Houston",
@@ -6091,20 +6097,20 @@
    "city": "Houston",
    "kind": "temperature_low",
    "horizon": "morning",
-   "n": 58,
-   "brier": 0.7014912247711165,
-   "market_brier": 0.3985463322180654,
-   "log_loss": 1.403934400428232,
-   "bias": -0.6829166666666672,
-   "mae": 1.1506752873563213,
-   "actual_temperature_n": 58,
-   "coverage80": 0.5517241379310345,
+   "n": 59,
+   "brier": 0.6896049328258371,
+   "market_brier": 0.3918165606823511,
+   "log_loss": 1.3803092467912135,
+   "bias": -0.6747316384180796,
+   "mae": 1.1345621468926548,
+   "actual_temperature_n": 59,
+   "coverage80": 0.559322033898305,
    "reliability": [
     {
      "bin": 0,
-     "n": 233,
-     "forecast": 0.00862211487728412,
-     "observed": 0.034334763948497854
+     "n": 238,
+     "forecast": 0.008482994816798095,
+     "observed": 0.03361344537815126
     },
     {
      "bin": 1,
@@ -6156,14 +6162,14 @@
     },
     {
      "bin": 9,
-     "n": 15,
-     "forecast": 0.9536683566972801,
-     "observed": 0.6
+     "n": 16,
+     "forecast": 0.9559390844042784,
+     "observed": 0.625
     }
    ],
-   "distinct_dates": 58,
+   "distinct_dates": 59,
    "effective_sample_note": "Descriptive scores; observations within and across dates may be correlated.",
-   "brier_skill": -0.7601246531790793
+   "brier_skill": -0.7600198716074829
   },
   {
    "city": "Las Vegas",
@@ -6391,10 +6397,10 @@
    "city": "Las Vegas",
    "kind": "rain",
    "horizon": "morning",
-   "n": 66,
-   "brier": 0.035084148077753875,
-   "market_brier": 0.019526893939393938,
-   "log_loss": 0.12503588150370004,
+   "n": 67,
+   "brier": 0.03618368242005193,
+   "market_brier": 0.01946865671641791,
+   "log_loss": 0.12914198723509052,
    "bias": null,
    "mae": null,
    "actual_temperature_n": 0,
@@ -6420,8 +6426,8 @@
     },
     {
      "bin": 3,
-     "n": 1,
-     "forecast": 0.3056536077227135,
+     "n": 2,
+     "forecast": 0.3177153639646307,
      "observed": 0
     },
     {
@@ -6455,9 +6461,9 @@
      "observed": 1
     }
    ],
-   "distinct_dates": 66,
+   "distinct_dates": 67,
    "effective_sample_note": "Descriptive scores; observations within and across dates may be correlated.",
-   "brier_skill": -0.7967091021565098
+   "brier_skill": -0.858560811210886
   },
   {
    "city": "Las Vegas",
@@ -6667,32 +6673,32 @@
    "city": "Las Vegas",
    "kind": "temperature",
    "horizon": "morning",
-   "n": 65,
-   "brier": 0.8196859272460217,
-   "market_brier": 0.5051750638538414,
-   "log_loss": 1.5257984449191575,
-   "bias": 1.7415104166666677,
-   "mae": 2.088125000000001,
-   "actual_temperature_n": 64,
-   "coverage80": 0.71875,
+   "n": 66,
+   "brier": 0.8135346784367448,
+   "market_brier": 0.5038654943767585,
+   "log_loss": 1.5147452395974523,
+   "bias": 1.7172179487179497,
+   "mae": 2.0585000000000013,
+   "actual_temperature_n": 65,
+   "coverage80": 0.7230769230769231,
    "reliability": [
     {
      "bin": 0,
-     "n": 166,
-     "forecast": 0.020964311476485756,
-     "observed": 0.030120481927710843
+     "n": 169,
+     "forecast": 0.021127011615753106,
+     "observed": 0.029585798816568046
     },
     {
      "bin": 1,
-     "n": 69,
-     "forecast": 0.1436997766410238,
-     "observed": 0.2898550724637681
+     "n": 70,
+     "forecast": 0.1443750722673668,
+     "observed": 0.2857142857142857
     },
     {
      "bin": 2,
-     "n": 74,
-     "forecast": 0.25052875774173516,
-     "observed": 0.2972972972972973
+     "n": 75,
+     "forecast": 0.25075690497046543,
+     "observed": 0.29333333333333333
     },
     {
      "bin": 3,
@@ -6702,9 +6708,9 @@
     },
     {
      "bin": 4,
-     "n": 26,
-     "forecast": 0.4400677946692818,
-     "observed": 0.2692307692307692
+     "n": 27,
+     "forecast": 0.44047270863163507,
+     "observed": 0.2962962962962963
     },
     {
      "bin": 5,
@@ -6725,9 +6731,9 @@
      "observed": 0
     }
    ],
-   "distinct_dates": 65,
+   "distinct_dates": 66,
    "effective_sample_note": "Descriptive scores; observations within and across dates may be correlated.",
-   "brier_skill": -0.6225779653351526
+   "brier_skill": -0.614587002912399
   },
   {
    "city": "Las Vegas",
@@ -6943,20 +6949,20 @@
    "city": "Las Vegas",
    "kind": "temperature_low",
    "horizon": "morning",
-   "n": 54,
-   "brier": 0.6073148664721432,
-   "market_brier": 0.3601363464822903,
-   "log_loss": 1.2448177990192872,
-   "bias": 1.2095679012345673,
-   "mae": 1.7106790123456785,
-   "actual_temperature_n": 54,
-   "coverage80": 0.7962962962962963,
+   "n": 55,
+   "brier": 0.6001423580450876,
+   "market_brier": 0.3672478147810656,
+   "log_loss": 1.2295723541803487,
+   "bias": 1.1843939393939387,
+   "mae": 1.6827575757575752,
+   "actual_temperature_n": 55,
+   "coverage80": 0.8,
    "reliability": [
     {
      "bin": 0,
-     "n": 137,
-     "forecast": 0.015785528196127843,
-     "observed": 0.014598540145985401
+     "n": 141,
+     "forecast": 0.015450886122693394,
+     "observed": 0.014184397163120567
     },
     {
      "bin": 1,
@@ -6972,9 +6978,9 @@
     },
     {
      "bin": 3,
-     "n": 23,
-     "forecast": 0.3356992216428469,
-     "observed": 0.30434782608695654
+     "n": 24,
+     "forecast": 0.33495943435859976,
+     "observed": 0.2916666666666667
     },
     {
      "bin": 4,
@@ -6987,6 +6993,12 @@
      "n": 9,
      "forecast": 0.5538114858380613,
      "observed": 0.7777777777777778
+    },
+    {
+     "bin": 6,
+     "n": 1,
+     "forecast": 0.6660980927488303,
+     "observed": 1
     },
     {
      "bin": 7,
@@ -7007,9 +7019,9 @@
      "observed": 1
     }
    ],
-   "distinct_dates": 54,
+   "distinct_dates": 55,
    "effective_sample_note": "Descriptive scores; observations within and across dates may be correlated.",
-   "brier_skill": -0.6863470527321736
+   "brier_skill": -0.6341618217738392
   },
   {
    "city": "Los Angeles",
@@ -7225,10 +7237,10 @@
    "city": "Los Angeles",
    "kind": "rain",
    "horizon": "morning",
-   "n": 66,
-   "brier": 0.04748997904793078,
-   "market_brier": 0.029396590909090907,
-   "log_loss": 0.15845011891533872,
+   "n": 67,
+   "brier": 0.05150411216809185,
+   "market_brier": 0.034420895522388056,
+   "log_loss": 0.1684246073310548,
    "bias": null,
    "mae": null,
    "actual_temperature_n": 0,
@@ -7266,8 +7278,8 @@
     },
     {
      "bin": 5,
-     "n": 2,
-     "forecast": 0.5839183404711683,
+     "n": 3,
+     "forecast": 0.5767879743456946,
      "observed": 0
     },
     {
@@ -7295,9 +7307,9 @@
      "observed": 0.75
     }
    ],
-   "distinct_dates": 66,
+   "distinct_dates": 67,
    "effective_sample_note": "Descriptive scores; observations within and across dates may be correlated.",
-   "brier_skill": -0.61549273501794
+   "brier_skill": -0.4963036663178191
   },
   {
    "city": "Los Angeles",
@@ -7525,26 +7537,26 @@
    "city": "Los Angeles",
    "kind": "temperature",
    "horizon": "morning",
-   "n": 65,
-   "brier": 0.6623039474865017,
-   "market_brier": 0.5160696871872147,
-   "log_loss": 1.3050749898828145,
-   "bias": -0.23708333333333265,
-   "mae": 1.9641406249999998,
-   "actual_temperature_n": 64,
-   "coverage80": 0.90625,
+   "n": 66,
+   "brier": 0.6681799633108826,
+   "market_brier": 0.526833904516711,
+   "log_loss": 1.3174026652386972,
+   "bias": -0.17420512820512762,
+   "mae": 1.9931538461538458,
+   "actual_temperature_n": 65,
+   "coverage80": 0.8923076923076924,
    "reliability": [
     {
      "bin": 0,
-     "n": 149,
-     "forecast": 0.03809615162373201,
-     "observed": 0.03355704697986577
+     "n": 151,
+     "forecast": 0.037601977345607294,
+     "observed": 0.033112582781456956
     },
     {
      "bin": 1,
-     "n": 118,
-     "forecast": 0.1488023155895803,
-     "observed": 0.09322033898305085
+     "n": 120,
+     "forecast": 0.14886831968155298,
+     "observed": 0.1
     },
     {
      "bin": 2,
@@ -7554,9 +7566,9 @@
     },
     {
      "bin": 3,
-     "n": 27,
-     "forecast": 0.33905475685079994,
-     "observed": 0.4074074074074074
+     "n": 29,
+     "forecast": 0.3395648732932787,
+     "observed": 0.3793103448275862
     },
     {
      "bin": 4,
@@ -7595,9 +7607,9 @@
      "observed": 1
     }
    ],
-   "distinct_dates": 65,
+   "distinct_dates": 66,
    "effective_sample_note": "Descriptive scores; observations within and across dates may be correlated.",
-   "brier_skill": -0.28336146053514977
+   "brier_skill": -0.26829339870188273
   },
   {
    "city": "Los Angeles",
@@ -7837,20 +7849,20 @@
    "city": "Los Angeles",
    "kind": "temperature_low",
    "horizon": "morning",
-   "n": 54,
-   "brier": 0.4752452616586274,
-   "market_brier": 0.2780231529865541,
-   "log_loss": 0.8141871396901664,
-   "bias": -0.3358333333333345,
-   "mae": 0.9147222222222227,
-   "actual_temperature_n": 54,
-   "coverage80": 0.8333333333333334,
+   "n": 55,
+   "brier": 0.47160576179264446,
+   "market_brier": 0.2807444367834303,
+   "log_loss": 0.807809195263511,
+   "bias": -0.33700000000000124,
+   "mae": 0.9053636363636369,
+   "actual_temperature_n": 55,
+   "coverage80": 0.8181818181818182,
    "reliability": [
     {
      "bin": 0,
-     "n": 195,
-     "forecast": 0.010300456311496696,
-     "observed": 0.005128205128205128
+     "n": 199,
+     "forecast": 0.010093414131100395,
+     "observed": 0.005025125628140704
     },
     {
      "bin": 1,
@@ -7866,9 +7878,9 @@
     },
     {
      "bin": 3,
-     "n": 21,
-     "forecast": 0.3378513099758239,
-     "observed": 0.19047619047619047
+     "n": 22,
+     "forecast": 0.33935164889990604,
+     "observed": 0.18181818181818182
     },
     {
      "bin": 4,
@@ -7884,9 +7896,9 @@
     },
     {
      "bin": 6,
-     "n": 10,
-     "forecast": 0.6549168868255572,
-     "observed": 0.6
+     "n": 11,
+     "forecast": 0.6525736064184381,
+     "observed": 0.6363636363636364
     },
     {
      "bin": 7,
@@ -7907,9 +7919,9 @@
      "observed": 1
     }
    ],
-   "distinct_dates": 54,
+   "distinct_dates": 55,
    "effective_sample_note": "Descriptive scores; observations within and across dates may be correlated.",
-   "brier_skill": -0.709372966076719
+   "brier_skill": -0.6798400965517508
   },
   {
    "city": "Miami",
@@ -7993,10 +8005,10 @@
    "city": "Miami",
    "kind": "rain",
    "horizon": "day_ahead",
-   "n": 72,
-   "brier": 0.16077022162256976,
-   "market_brier": 0.15529340277777778,
-   "log_loss": 0.48441604760728724,
+   "n": 73,
+   "brier": 0.1613496637556056,
+   "market_brier": 0.15435821917808218,
+   "log_loss": 0.4859855175587205,
    "bias": null,
    "mae": null,
    "actual_temperature_n": 0,
@@ -8028,9 +8040,9 @@
     },
     {
      "bin": 4,
-     "n": 7,
-     "forecast": 0.4553648715098092,
-     "observed": 0.2857142857142857
+     "n": 8,
+     "forecast": 0.45477330388945353,
+     "observed": 0.25
     },
     {
      "bin": 5,
@@ -8063,9 +8075,9 @@
      "observed": 1
     }
    ],
-   "distinct_dates": 72,
+   "distinct_dates": 73,
    "effective_sample_note": "Descriptive scores; observations within and across dates may be correlated.",
-   "brier_skill": -0.03526755642433321
+   "brier_skill": -0.04529363330797076
   },
   {
    "city": "Miami",
@@ -8995,10 +9007,10 @@
    "city": "Minneapolis",
    "kind": "rain",
    "horizon": "morning",
-   "n": 70,
-   "brier": 0.051255140216540575,
-   "market_brier": 0.022133214285714287,
-   "log_loss": 0.17593191613970802,
+   "n": 71,
+   "brier": 0.05218586396886351,
+   "market_brier": 0.021900704225352112,
+   "log_loss": 0.17936073050913262,
    "bias": null,
    "mae": null,
    "actual_temperature_n": 0,
@@ -9024,9 +9036,9 @@
     },
     {
      "bin": 3,
-     "n": 2,
-     "forecast": 0.36933350737721493,
-     "observed": 1
+     "n": 3,
+     "forecast": 0.36040373712161233,
+     "observed": 0.6666666666666666
     },
     {
      "bin": 4,
@@ -9065,9 +9077,9 @@
      "observed": 1
     }
    ],
-   "distinct_dates": 70,
+   "distinct_dates": 71,
    "effective_sample_note": "Descriptive scores; observations within and across dates may be correlated.",
-   "brier_skill": -1.315756742554235
+   "brier_skill": -1.3828395393995363
   },
   {
    "city": "Minneapolis",
@@ -9277,20 +9289,20 @@
    "city": "Minneapolis",
    "kind": "temperature",
    "horizon": "morning",
-   "n": 70,
-   "brier": 0.8271203466869039,
-   "market_brier": 0.5054021625830728,
-   "log_loss": 2.038596858976997,
-   "bias": 1.841154761904761,
-   "mae": 2.6277261904761895,
-   "actual_temperature_n": 70,
-   "coverage80": 0.4857142857142857,
+   "n": 71,
+   "brier": 0.8273778984705997,
+   "market_brier": 0.5098455916159299,
+   "log_loss": 2.0256465098756404,
+   "bias": 1.834061032863849,
+   "mae": 2.609553990610328,
+   "actual_temperature_n": 71,
+   "coverage80": 0.49295774647887325,
    "reliability": [
     {
      "bin": 0,
-     "n": 198,
-     "forecast": 0.018156652748580252,
-     "observed": 0.08080808080808081
+     "n": 202,
+     "forecast": 0.018041464992025608,
+     "observed": 0.07920792079207921
     },
     {
      "bin": 1,
@@ -9306,9 +9318,9 @@
     },
     {
      "bin": 3,
-     "n": 58,
-     "forecast": 0.3494312747228767,
-     "observed": 0.1896551724137931
+     "n": 59,
+     "forecast": 0.3490437339701795,
+     "observed": 0.2033898305084746
     },
     {
      "bin": 4,
@@ -9324,9 +9336,9 @@
     },
     {
      "bin": 6,
-     "n": 4,
-     "forecast": 0.6549198574516792,
-     "observed": 0.5
+     "n": 5,
+     "forecast": 0.6487508750645381,
+     "observed": 0.4
     },
     {
      "bin": 7,
@@ -9347,9 +9359,9 @@
      "observed": 1
     }
    ],
-   "distinct_dates": 70,
+   "distinct_dates": 71,
    "effective_sample_note": "Descriptive scores; observations within and across dates may be correlated.",
-   "brier_skill": -0.6365587801594546
+   "brier_skill": -0.6228009265477166
   },
   {
    "city": "Minneapolis",
@@ -9589,20 +9601,20 @@
    "city": "Minneapolis",
    "kind": "temperature_low",
    "horizon": "morning",
-   "n": 58,
-   "brier": 0.5893429200379604,
-   "market_brier": 0.41688399868710424,
-   "log_loss": 1.4954353154436102,
-   "bias": -0.7226436781609199,
-   "mae": 1.2593678160919541,
-   "actual_temperature_n": 58,
-   "coverage80": 0.6379310344827587,
+   "n": 59,
+   "brier": 0.5824793278402853,
+   "market_brier": 0.4101603771706806,
+   "log_loss": 1.4768869936250026,
+   "bias": -0.7099717514124297,
+   "mae": 1.238446327683616,
+   "actual_temperature_n": 59,
+   "coverage80": 0.6440677966101694,
    "reliability": [
     {
      "bin": 0,
-     "n": 220,
-     "forecast": 0.010403565029714339,
-     "observed": 0.02727272727272727
+     "n": 224,
+     "forecast": 0.010499784366135037,
+     "observed": 0.026785714285714284
     },
     {
      "bin": 1,
@@ -9612,9 +9624,9 @@
     },
     {
      "bin": 2,
-     "n": 22,
-     "forecast": 0.2459880175798329,
-     "observed": 0.3181818181818182
+     "n": 23,
+     "forecast": 0.24691197400905626,
+     "observed": 0.30434782608695654
     },
     {
      "bin": 3,
@@ -9636,9 +9648,9 @@
     },
     {
      "bin": 6,
-     "n": 9,
-     "forecast": 0.641167302327112,
-     "observed": 0.6666666666666666
+     "n": 10,
+     "forecast": 0.6440099314014944,
+     "observed": 0.7
     },
     {
      "bin": 7,
@@ -9659,9 +9671,9 @@
      "observed": 0.8461538461538461
     }
    ],
-   "distinct_dates": 58,
+   "distinct_dates": 59,
    "effective_sample_note": "Descriptive scores; observations within and across dates may be correlated.",
-   "brier_skill": -0.4136856341188011
+   "brier_skill": -0.42012578557264546
   },
   {
    "city": "New Orleans",
@@ -9901,10 +9913,10 @@
    "city": "New Orleans",
    "kind": "rain",
    "horizon": "morning",
-   "n": 70,
-   "brier": 0.06674669464524076,
-   "market_brier": 0.047050357142857144,
-   "log_loss": 0.2240456452820723,
+   "n": 71,
+   "brier": 0.0660136571260763,
+   "market_brier": 0.04689612676056338,
+   "log_loss": 0.22271052831550867,
    "bias": null,
    "mae": null,
    "actual_temperature_n": 0,
@@ -9960,8 +9972,8 @@
     },
     {
      "bin": 8,
-     "n": 1,
-     "forecast": 0.8984755387230869,
+     "n": 2,
+     "forecast": 0.8886138656919416,
      "observed": 1
     },
     {
@@ -9971,9 +9983,9 @@
      "observed": 1
     }
    ],
-   "distinct_dates": 70,
+   "distinct_dates": 71,
    "effective_sample_note": "Descriptive scores; observations within and across dates may be correlated.",
-   "brier_skill": -0.41862248659623136
+   "brier_skill": -0.4076569151034779
   },
   {
    "city": "New Orleans",
@@ -10177,32 +10189,32 @@
    "city": "New Orleans",
    "kind": "temperature",
    "horizon": "morning",
-   "n": 70,
-   "brier": 0.7113288678550369,
-   "market_brier": 0.526818270083925,
-   "log_loss": 1.3480344869397767,
-   "bias": 0.4634761904761902,
-   "mae": 1.2969761904761912,
-   "actual_temperature_n": 70,
-   "coverage80": 0.9571428571428572,
+   "n": 71,
+   "brier": 0.7162550663719971,
+   "market_brier": 0.5291976295787195,
+   "log_loss": 1.3640327308860327,
+   "bias": 0.5175117370892016,
+   "mae": 1.3392723004694842,
+   "actual_temperature_n": 71,
+   "coverage80": 0.9436619718309859,
    "reliability": [
     {
      "bin": 0,
-     "n": 160,
-     "forecast": 0.03667892125777435,
-     "observed": 0.0125
+     "n": 162,
+     "forecast": 0.03676053626663302,
+     "observed": 0.018518518518518517
     },
     {
      "bin": 1,
-     "n": 95,
-     "forecast": 0.16035538699959215,
-     "observed": 0.10526315789473684
+     "n": 97,
+     "forecast": 0.1606579744042161,
+     "observed": 0.10309278350515463
     },
     {
      "bin": 2,
-     "n": 99,
-     "forecast": 0.2453867490825492,
-     "observed": 0.35353535353535354
+     "n": 101,
+     "forecast": 0.2461054151779605,
+     "observed": 0.3465346534653465
     },
     {
      "bin": 3,
@@ -10235,9 +10247,9 @@
      "observed": 1
     }
    ],
-   "distinct_dates": 70,
+   "distinct_dates": 71,
    "effective_sample_note": "Descriptive scores; observations within and across dates may be correlated.",
-   "brier_skill": -0.3502357610751017
+   "brier_skill": -0.3534736860824361
   },
   {
    "city": "New Orleans",
@@ -10471,26 +10483,26 @@
    "city": "New Orleans",
    "kind": "temperature_low",
    "horizon": "morning",
-   "n": 58,
-   "brier": 0.6149785231002683,
-   "market_brier": 0.45754098570775864,
-   "log_loss": 1.4666869339720698,
-   "bias": -0.32602011494253,
-   "mae": 1.128261494252874,
-   "actual_temperature_n": 58,
-   "coverage80": 0.603448275862069,
+   "n": 59,
+   "brier": 0.6054744594368985,
+   "market_brier": 0.4497982719938293,
+   "log_loss": 1.444877663338305,
+   "bias": -0.32388418079096176,
+   "mae": 1.112528248587571,
+   "actual_temperature_n": 59,
+   "coverage80": 0.6101694915254238,
    "reliability": [
     {
      "bin": 0,
-     "n": 218,
-     "forecast": 0.010380012623171743,
-     "observed": 0.022935779816513763
+     "n": 222,
+     "forecast": 0.010192985404899784,
+     "observed": 0.02252252252252252
     },
     {
      "bin": 1,
-     "n": 28,
-     "forecast": 0.1550299489662878,
-     "observed": 0.21428571428571427
+     "n": 29,
+     "forecast": 0.15536269675778702,
+     "observed": 0.20689655172413793
     },
     {
      "bin": 2,
@@ -10530,9 +10542,9 @@
     },
     {
      "bin": 8,
-     "n": 10,
-     "forecast": 0.8416007796055253,
-     "observed": 0.5
+     "n": 11,
+     "forecast": 0.841029832099925,
+     "observed": 0.5454545454545454
     },
     {
      "bin": 9,
@@ -10541,9 +10553,9 @@
      "observed": 0.9
     }
    ],
-   "distinct_dates": 58,
+   "distinct_dates": 59,
    "effective_sample_note": "Descriptive scores; observations within and across dates may be correlated.",
-   "brier_skill": -0.3440949386183918
+   "brier_skill": -0.34610223545991037
   },
   {
    "city": "New York",
@@ -10627,10 +10639,10 @@
    "city": "New York",
    "kind": "rain",
    "horizon": "day_ahead",
-   "n": 72,
-   "brier": 0.05212496308872306,
-   "market_brier": 0.04540416666666667,
-   "log_loss": 0.169811834846531,
+   "n": 73,
+   "brier": 0.05141303695504371,
+   "market_brier": 0.04478253424657534,
+   "log_loss": 0.1676569029304602,
    "bias": null,
    "mae": null,
    "actual_temperature_n": 0,
@@ -10638,8 +10650,8 @@
    "reliability": [
     {
      "bin": 0,
-     "n": 42,
-     "forecast": 0.02118229053431793,
+     "n": 43,
+     "forecast": 0.02097860894180202,
      "observed": 0
     },
     {
@@ -10691,9 +10703,9 @@
      "observed": 1
     }
    ],
-   "distinct_dates": 72,
+   "distinct_dates": 73,
    "effective_sample_note": "Descriptive scores; observations within and across dates may be correlated.",
-   "brier_skill": -0.14802157853478337
+   "brier_skill": -0.14806001536135538
   },
   {
    "city": "New York",
@@ -11497,10 +11509,10 @@
    "city": "Newark",
    "kind": "rain",
    "horizon": "day_ahead",
-   "n": 72,
-   "brier": 0.04679210403678284,
-   "market_brier": 0.05183125,
-   "log_loss": 0.1593273816041862,
+   "n": 73,
+   "brier": 0.04615323743959521,
+   "market_brier": 0.05112157534246576,
+   "log_loss": 0.15731634404591888,
    "bias": null,
    "mae": null,
    "actual_temperature_n": 0,
@@ -11508,8 +11520,8 @@
    "reliability": [
     {
      "bin": 0,
-     "n": 42,
-     "forecast": 0.02015308569472615,
+     "n": 43,
+     "forecast": 0.019973794639291036,
      "observed": 0
     },
     {
@@ -11561,9 +11573,9 @@
      "observed": 1
     }
    ],
-   "distinct_dates": 72,
+   "distinct_dates": 73,
    "effective_sample_note": "Descriptive scores; observations within and across dates may be correlated.",
-   "brier_skill": 0.09722215773721765
+   "brier_skill": 0.09718671362506792
   },
   {
    "city": "Newark",
@@ -12553,10 +12565,10 @@
    "city": "Oklahoma City",
    "kind": "rain",
    "horizon": "morning",
-   "n": 70,
-   "brier": 0.07347483609237808,
-   "market_brier": 0.037238214285714284,
-   "log_loss": 0.2287716676650559,
+   "n": 71,
+   "brier": 0.07246521384844755,
+   "market_brier": 0.036714084507042256,
+   "log_loss": 0.2261586850912684,
    "bias": null,
    "mae": null,
    "actual_temperature_n": 0,
@@ -12618,14 +12630,14 @@
     },
     {
      "bin": 9,
-     "n": 5,
-     "forecast": 0.9604303337290055,
+     "n": 6,
+     "forecast": 0.959970616974391,
      "observed": 1
     }
    ],
-   "distinct_dates": 70,
+   "distinct_dates": 71,
    "effective_sample_note": "Descriptive scores; observations within and across dates may be correlated.",
-   "brier_skill": -0.973103101255993
+   "brier_skill": -0.9737715054435783
   },
   {
    "city": "Oklahoma City",
@@ -12835,32 +12847,32 @@
    "city": "Oklahoma City",
    "kind": "temperature",
    "horizon": "morning",
-   "n": 70,
-   "brier": 0.7210635335892599,
-   "market_brier": 0.5089747964541995,
-   "log_loss": 1.4552170550516383,
-   "bias": 1.401071428571429,
-   "mae": 2.0649047619047614,
-   "actual_temperature_n": 70,
-   "coverage80": 0.7428571428571429,
+   "n": 71,
+   "brier": 0.7251637217531535,
+   "market_brier": 0.510472158373719,
+   "log_loss": 1.4626297230442478,
+   "bias": 1.3253521126760568,
+   "mae": 2.0918075117370885,
+   "actual_temperature_n": 71,
+   "coverage80": 0.7323943661971831,
    "reliability": [
     {
      "bin": 0,
-     "n": 184,
-     "forecast": 0.023505150495117273,
-     "observed": 0.043478260869565216
+     "n": 186,
+     "forecast": 0.02329529718126318,
+     "observed": 0.043010752688172046
     },
     {
      "bin": 1,
-     "n": 85,
-     "forecast": 0.14737589972248108,
-     "observed": 0.1411764705882353
+     "n": 87,
+     "forecast": 0.14760868737730076,
+     "observed": 0.14942528735632185
     },
     {
      "bin": 2,
-     "n": 59,
-     "forecast": 0.24517754973636266,
-     "observed": 0.2542372881355932
+     "n": 60,
+     "forecast": 0.24566127235667445,
+     "observed": 0.25
     },
     {
      "bin": 3,
@@ -12870,9 +12882,9 @@
     },
     {
      "bin": 4,
-     "n": 29,
-     "forecast": 0.43542340266372853,
-     "observed": 0.2413793103448276
+     "n": 30,
+     "forecast": 0.43433652867551364,
+     "observed": 0.23333333333333334
     },
     {
      "bin": 5,
@@ -12899,9 +12911,9 @@
      "observed": 1
     }
    ],
-   "distinct_dates": 70,
+   "distinct_dates": 71,
    "effective_sample_note": "Descriptive scores; observations within and across dates may be correlated.",
-   "brier_skill": -0.41669791630663844
+   "brier_skill": -0.42057448160034205
   },
   {
    "city": "Oklahoma City",
@@ -13129,20 +13141,20 @@
    "city": "Oklahoma City",
    "kind": "temperature_low",
    "horizon": "morning",
-   "n": 58,
-   "brier": 0.6801468749888289,
-   "market_brier": 0.3668172381958198,
-   "log_loss": 1.9487542097531707,
-   "bias": -1.1467241379310344,
-   "mae": 1.3258620689655172,
-   "actual_temperature_n": 58,
-   "coverage80": 0.4827586206896552,
+   "n": 59,
+   "brier": 0.6704114848628729,
+   "market_brier": 0.3791441629132865,
+   "log_loss": 1.9201754761640655,
+   "bias": -1.1130932203389832,
+   "mae": 1.3175847457627117,
+   "actual_temperature_n": 59,
+   "coverage80": 0.4745762711864407,
    "reliability": [
     {
      "bin": 0,
-     "n": 250,
-     "forecast": 0.006369116258119849,
-     "observed": 0.06
+     "n": 254,
+     "forecast": 0.0062767583002663165,
+     "observed": 0.05905511811023622
     },
     {
      "bin": 1,
@@ -13152,9 +13164,9 @@
     },
     {
      "bin": 2,
-     "n": 8,
-     "forecast": 0.2694138677924725,
-     "observed": 0.25
+     "n": 9,
+     "forecast": 0.26491675656269426,
+     "observed": 0.2222222222222222
     },
     {
      "bin": 3,
@@ -13182,9 +13194,9 @@
     },
     {
      "bin": 7,
-     "n": 7,
-     "forecast": 0.7423961083903033,
-     "observed": 0.2857142857142857
+     "n": 8,
+     "forecast": 0.7457269185337466,
+     "observed": 0.375
     },
     {
      "bin": 8,
@@ -13199,9 +13211,9 @@
      "observed": 0.7391304347826086
     }
    ],
-   "distinct_dates": 58,
+   "distinct_dates": 59,
    "effective_sample_note": "Descriptive scores; observations within and across dates may be correlated.",
-   "brier_skill": -0.8541846024851831
+   "brier_skill": -0.7682231468672294
   },
   {
    "city": "Philadelphia",
@@ -13285,10 +13297,10 @@
    "city": "Philadelphia",
    "kind": "rain",
    "horizon": "day_ahead",
-   "n": 72,
-   "brier": 0.06542921223465242,
-   "market_brier": 0.054302777777777776,
-   "log_loss": 0.2084091962127263,
+   "n": 73,
+   "brier": 0.06453352262735082,
+   "market_brier": 0.053559246575342466,
+   "log_loss": 0.20564531056695282,
    "bias": null,
    "mae": null,
    "actual_temperature_n": 0,
@@ -13296,8 +13308,8 @@
    "reliability": [
     {
      "bin": 0,
-     "n": 40,
-     "forecast": 0.018661489976421506,
+     "n": 41,
+     "forecast": 0.01836788073984813,
      "observed": 0
     },
     {
@@ -13349,9 +13361,9 @@
      "observed": 1
     }
    ],
-   "distinct_dates": 72,
+   "distinct_dates": 73,
    "effective_sample_note": "Descriptive scores; observations within and across dates may be correlated.",
-   "brier_skill": -0.20489623021509407
+   "brier_skill": -0.20489974661183297
   },
   {
    "city": "Philadelphia",
@@ -14587,20 +14599,20 @@
    "city": "Phoenix",
    "kind": "temperature",
    "horizon": "morning",
-   "n": 66,
-   "brier": 1.060287654955809,
-   "market_brier": 0.5278408182817808,
-   "log_loss": 2.442075219471374,
-   "bias": 2.9403282828282826,
-   "mae": 3.1363131313131305,
-   "actual_temperature_n": 66,
-   "coverage80": 0.3939393939393939,
+   "n": 67,
+   "brier": 1.0657625518168454,
+   "market_brier": 0.5229823243478704,
+   "log_loss": 2.4545766134054574,
+   "bias": 2.940099502487562,
+   "mae": 3.1331592039800986,
+   "actual_temperature_n": 67,
+   "coverage80": 0.3880597014925373,
    "reliability": [
     {
      "bin": 0,
-     "n": 193,
-     "forecast": 0.019296933542120146,
-     "observed": 0.15544041450777202
+     "n": 197,
+     "forecast": 0.019096208343784567,
+     "observed": 0.15736040609137056
     },
     {
      "bin": 1,
@@ -14616,9 +14628,9 @@
     },
     {
      "bin": 3,
-     "n": 38,
-     "forecast": 0.3438142748044794,
-     "observed": 0.21052631578947367
+     "n": 39,
+     "forecast": 0.34380638152749493,
+     "observed": 0.20512820512820512
     },
     {
      "bin": 4,
@@ -14634,9 +14646,9 @@
     },
     {
      "bin": 6,
-     "n": 7,
-     "forecast": 0.6183328163971451,
-     "observed": 0.14285714285714285
+     "n": 8,
+     "forecast": 0.6183973009601947,
+     "observed": 0.125
     },
     {
      "bin": 7,
@@ -14657,9 +14669,9 @@
      "observed": 0
     }
    ],
-   "distinct_dates": 66,
+   "distinct_dates": 67,
    "effective_sample_note": "Descriptive scores; observations within and across dates may be correlated.",
-   "brier_skill": -1.0087261504467215
+   "brier_skill": -1.0378557786743396
   },
   {
    "city": "Phoenix",
@@ -14887,26 +14899,26 @@
    "city": "Phoenix",
    "kind": "temperature_low",
    "horizon": "morning",
-   "n": 54,
-   "brier": 0.5273636369462616,
-   "market_brier": 0.3451057771546548,
-   "log_loss": 1.019225889528926,
-   "bias": 0.7881790123456786,
-   "mae": 1.334845679012345,
-   "actual_temperature_n": 54,
-   "coverage80": 0.9074074074074074,
+   "n": 55,
+   "brier": 0.5288149621995654,
+   "market_brier": 0.3595652792841169,
+   "log_loss": 1.0172288396507012,
+   "bias": 0.7879393939393934,
+   "mae": 1.324666666666666,
+   "actual_temperature_n": 55,
+   "coverage80": 0.9090909090909091,
    "reliability": [
     {
      "bin": 0,
-     "n": 146,
-     "forecast": 0.021046642087363242,
-     "observed": 0.0136986301369863
+     "n": 149,
+     "forecast": 0.02062332647555558,
+     "observed": 0.013422818791946308
     },
     {
      "bin": 1,
-     "n": 59,
-     "forecast": 0.1539897381907016,
-     "observed": 0.05084745762711865
+     "n": 60,
+     "forecast": 0.15323290745012638,
+     "observed": 0.05
     },
     {
      "bin": 2,
@@ -14922,9 +14934,9 @@
     },
     {
      "bin": 4,
-     "n": 14,
-     "forecast": 0.4401326236283915,
-     "observed": 0.7142857142857143
+     "n": 16,
+     "forecast": 0.4408256835586591,
+     "observed": 0.6875
     },
     {
      "bin": 5,
@@ -14951,9 +14963,9 @@
      "observed": 1
     }
    ],
-   "distinct_dates": 54,
+   "distinct_dates": 55,
    "effective_sample_note": "Descriptive scores; observations within and across dates may be correlated.",
-   "brier_skill": -0.5281217292109552
+   "brier_skill": -0.4707064131787675
   },
   {
    "city": "San Antonio",
@@ -15193,10 +15205,10 @@
    "city": "San Antonio",
    "kind": "rain",
    "horizon": "morning",
-   "n": 70,
-   "brier": 0.07211868429855885,
-   "market_brier": 0.048525,
-   "log_loss": 0.24202474916394853,
+   "n": 71,
+   "brier": 0.07550060038475376,
+   "market_brier": 0.048793661971830986,
+   "log_loss": 0.2501400474518609,
    "bias": null,
    "mae": null,
    "actual_temperature_n": 0,
@@ -15234,9 +15246,9 @@
     },
     {
      "bin": 5,
-     "n": 4,
-     "forecast": 0.5631599796676487,
-     "observed": 0.5
+     "n": 5,
+     "forecast": 0.5622839189533988,
+     "observed": 0.4
     },
     {
      "bin": 6,
@@ -15257,9 +15269,9 @@
      "observed": 1
     }
    ],
-   "distinct_dates": 70,
+   "distinct_dates": 71,
    "effective_sample_note": "Descriptive scores; observations within and across dates may be correlated.",
-   "brier_skill": -0.48621709013001224
+   "brier_skill": -0.5473444159272352
   },
   {
    "city": "San Antonio",
@@ -15463,20 +15475,20 @@
    "city": "San Antonio",
    "kind": "temperature",
    "horizon": "morning",
-   "n": 70,
-   "brier": 0.6983013942483001,
-   "market_brier": 0.44379561056914685,
-   "log_loss": 1.3232099462151767,
-   "bias": 1.035304315476191,
-   "mae": 1.6328043154761893,
-   "actual_temperature_n": 70,
-   "coverage80": 0.7714285714285715,
+   "n": 71,
+   "brier": 0.7039243925188151,
+   "market_brier": 0.45567368948586623,
+   "log_loss": 1.3380847262587976,
+   "bias": 1.0693141138497657,
+   "mae": 1.6583986208920176,
+   "actual_temperature_n": 71,
+   "coverage80": 0.7605633802816901,
    "reliability": [
     {
      "bin": 0,
-     "n": 192,
-     "forecast": 0.01982197794717682,
-     "observed": 0.026041666666666668
+     "n": 195,
+     "forecast": 0.02001485215595755,
+     "observed": 0.03076923076923077
     },
     {
      "bin": 1,
@@ -15486,15 +15498,15 @@
     },
     {
      "bin": 2,
-     "n": 63,
-     "forecast": 0.2503345283764083,
-     "observed": 0.2222222222222222
+     "n": 64,
+     "forecast": 0.25056071763903687,
+     "observed": 0.21875
     },
     {
      "bin": 3,
-     "n": 57,
-     "forecast": 0.3431840443520104,
-     "observed": 0.3684210526315789
+     "n": 59,
+     "forecast": 0.34236616071739295,
+     "observed": 0.3559322033898305
     },
     {
      "bin": 4,
@@ -15527,9 +15539,9 @@
      "observed": 1
     }
    ],
-   "distinct_dates": 70,
+   "distinct_dates": 71,
    "effective_sample_note": "Descriptive scores; observations within and across dates may be correlated.",
-   "brier_skill": -0.5734752161085181
+   "brier_skill": -0.5447992911617272
   },
   {
    "city": "San Antonio",
@@ -15763,32 +15775,32 @@
    "city": "San Antonio",
    "kind": "temperature_low",
    "horizon": "morning",
-   "n": 58,
-   "brier": 0.6427543472381343,
-   "market_brier": 0.43419710281090496,
-   "log_loss": 1.4967903336401756,
-   "bias": -0.8245258620689658,
-   "mae": 1.1850431034482767,
-   "actual_temperature_n": 58,
-   "coverage80": 0.5517241379310345,
+   "n": 59,
+   "brier": 0.6465522034944403,
+   "market_brier": 0.43643235535854635,
+   "log_loss": 1.5011764131779115,
+   "bias": -0.8525000000000004,
+   "mae": 1.2069067796610178,
+   "actual_temperature_n": 59,
+   "coverage80": 0.559322033898305,
    "reliability": [
     {
      "bin": 0,
-     "n": 227,
-     "forecast": 0.006909006150093626,
-     "observed": 0.048458149779735685
+     "n": 228,
+     "forecast": 0.006903623429637895,
+     "observed": 0.04824561403508772
     },
     {
      "bin": 1,
-     "n": 23,
-     "forecast": 0.15154273577039898,
-     "observed": 0.17391304347826086
+     "n": 25,
+     "forecast": 0.1508182578704523,
+     "observed": 0.2
     },
     {
      "bin": 2,
-     "n": 17,
-     "forecast": 0.25250214096240053,
-     "observed": 0.23529411764705882
+     "n": 20,
+     "forecast": 0.25009405632162457,
+     "observed": 0.2
     },
     {
      "bin": 3,
@@ -15833,9 +15845,9 @@
      "observed": 0.7857142857142857
     }
    ],
-   "distinct_dates": 58,
+   "distinct_dates": 59,
    "effective_sample_note": "Descriptive scores; observations within and across dates may be correlated.",
-   "brier_skill": -0.48032850306248376
+   "brier_skill": -0.48144883291998886
   },
   {
    "city": "San Diego",
@@ -16045,26 +16057,26 @@
    "city": "San Diego",
    "kind": "temperature",
    "horizon": "morning",
-   "n": 64,
-   "brier": 0.7674305893799587,
-   "market_brier": 0.5841896521388165,
-   "log_loss": 1.5310908570283654,
-   "bias": -0.8116406250000006,
-   "mae": 2.2456249999999995,
-   "actual_temperature_n": 64,
-   "coverage80": 0.765625,
+   "n": 65,
+   "brier": 0.7754650698388617,
+   "market_brier": 0.5971195141032835,
+   "log_loss": 1.5899466130018731,
+   "bias": -0.7326153846153851,
+   "mae": 2.2776153846153844,
+   "actual_temperature_n": 65,
+   "coverage80": 0.7538461538461538,
    "reliability": [
     {
      "bin": 0,
-     "n": 139,
-     "forecast": 0.03961939056265646,
-     "observed": 0.050359712230215826
+     "n": 141,
+     "forecast": 0.03909112853183278,
+     "observed": 0.05673758865248227
     },
     {
      "bin": 1,
-     "n": 102,
-     "forecast": 0.14523599622367683,
-     "observed": 0.14705882352941177
+     "n": 104,
+     "forecast": 0.14509640957631875,
+     "observed": 0.14423076923076922
     },
     {
      "bin": 2,
@@ -16074,9 +16086,9 @@
     },
     {
      "bin": 3,
-     "n": 38,
-     "forecast": 0.3500489423339511,
-     "observed": 0.3157894736842105
+     "n": 40,
+     "forecast": 0.35052877481972133,
+     "observed": 0.3
     },
     {
      "bin": 4,
@@ -16097,9 +16109,9 @@
      "observed": 0.6
     }
    ],
-   "distinct_dates": 64,
+   "distinct_dates": 65,
    "effective_sample_note": "Descriptive scores; observations within and across dates may be correlated.",
-   "brier_skill": -0.31366686583760317
+   "brier_skill": -0.2986764818822014
   },
   {
    "city": "San Diego",
@@ -16327,20 +16339,20 @@
    "city": "San Diego",
    "kind": "temperature_low",
    "horizon": "morning",
-   "n": 53,
-   "brier": 0.5089949114835903,
-   "market_brier": 0.4314870752361906,
-   "log_loss": 0.9774645373046125,
-   "bias": 0.11547169811320548,
-   "mae": 1.1148113207547172,
-   "actual_temperature_n": 53,
-   "coverage80": 0.660377358490566,
+   "n": 54,
+   "brier": 0.5031322409310958,
+   "market_brier": 0.4267398212552715,
+   "log_loss": 0.9669935900494094,
+   "bias": 0.11240740740740544,
+   "mae": 1.0950925925925927,
+   "actual_temperature_n": 54,
+   "coverage80": 0.6666666666666666,
    "reliability": [
     {
      "bin": 0,
-     "n": 186,
-     "forecast": 0.009031670978552215,
-     "observed": 0.016129032258064516
+     "n": 190,
+     "forecast": 0.009185696878157274,
+     "observed": 0.015789473684210527
     },
     {
      "bin": 1,
@@ -16350,9 +16362,9 @@
     },
     {
      "bin": 2,
-     "n": 25,
-     "forecast": 0.2458192308839455,
-     "observed": 0.32
+     "n": 26,
+     "forecast": 0.2468379616492699,
+     "observed": 0.3076923076923077
     },
     {
      "bin": 3,
@@ -16374,9 +16386,9 @@
     },
     {
      "bin": 6,
-     "n": 9,
-     "forecast": 0.6470319601046333,
-     "observed": 0.5555555555555556
+     "n": 10,
+     "forecast": 0.6485589805320148,
+     "observed": 0.6
     },
     {
      "bin": 7,
@@ -16397,9 +16409,9 @@
      "observed": 1
     }
    ],
-   "distinct_dates": 53,
+   "distinct_dates": 54,
    "effective_sample_note": "Descriptive scores; observations within and across dates may be correlated.",
-   "brier_skill": -0.1796295664359655
+   "brier_skill": -0.1790140405718712
   },
   {
    "city": "San Francisco",
@@ -16633,10 +16645,10 @@
    "city": "San Francisco",
    "kind": "rain",
    "horizon": "morning",
-   "n": 66,
-   "brier": 0.035318585604402965,
-   "market_brier": 0.02901628787878788,
-   "log_loss": 0.12457462922850793,
+   "n": 67,
+   "brier": 0.034795010894882475,
+   "market_brier": 0.02858358208955224,
+   "log_loss": 0.12294788850705887,
    "bias": null,
    "mae": null,
    "actual_temperature_n": 0,
@@ -16692,14 +16704,14 @@
     },
     {
      "bin": 9,
-     "n": 4,
-     "forecast": 0.9662645908811449,
+     "n": 5,
+     "forecast": 0.9699192298742086,
      "observed": 1
     }
    ],
-   "distinct_dates": 66,
+   "distinct_dates": 67,
    "effective_sample_note": "Descriptive scores; observations within and across dates may be correlated.",
-   "brier_skill": -0.21719862140678337
+   "brier_skill": -0.2173075713838053
   },
   {
    "city": "San Francisco",
@@ -16915,20 +16927,20 @@
    "city": "San Francisco",
    "kind": "temperature",
    "horizon": "morning",
-   "n": 65,
-   "brier": 0.768497840970885,
-   "market_brier": 0.6036068091326885,
-   "log_loss": 1.4907905125376975,
-   "bias": 0.061820512820513,
-   "mae": 2.201102564102564,
-   "actual_temperature_n": 65,
-   "coverage80": 0.8461538461538461,
+   "n": 66,
+   "brier": 0.7684529857617718,
+   "market_brier": 0.5976104105987504,
+   "log_loss": 1.4838147479511676,
+   "bias": 0.07357323232323248,
+   "mae": 2.180441919191919,
+   "actual_temperature_n": 66,
+   "coverage80": 0.8484848484848485,
    "reliability": [
     {
      "bin": 0,
-     "n": 140,
-     "forecast": 0.03768259520976996,
-     "observed": 0.03571428571428571
+     "n": 144,
+     "forecast": 0.03699676552370595,
+     "observed": 0.034722222222222224
     },
     {
      "bin": 1,
@@ -16944,9 +16956,9 @@
     },
     {
      "bin": 3,
-     "n": 39,
-     "forecast": 0.3456214736817747,
-     "observed": 0.3333333333333333
+     "n": 40,
+     "forecast": 0.34590263027022594,
+     "observed": 0.35
     },
     {
      "bin": 4,
@@ -16956,9 +16968,9 @@
     },
     {
      "bin": 5,
-     "n": 3,
-     "forecast": 0.5244943916681141,
-     "observed": 0.3333333333333333
+     "n": 4,
+     "forecast": 0.5411611329346644,
+     "observed": 0.25
     },
     {
      "bin": 6,
@@ -16967,9 +16979,9 @@
      "observed": 0
     }
    ],
-   "distinct_dates": 65,
+   "distinct_dates": 66,
    "effective_sample_note": "Descriptive scores; observations within and across dates may be correlated.",
-   "brier_skill": -0.27317622886846715
+   "brier_skill": -0.285876169713732
   },
   {
    "city": "San Francisco",
@@ -17197,32 +17209,32 @@
    "city": "San Francisco",
    "kind": "temperature_low",
    "horizon": "morning",
-   "n": 54,
-   "brier": 0.42707481280656245,
-   "market_brier": 0.3558325168200371,
-   "log_loss": 0.7168176774331569,
-   "bias": 0.1908333333333324,
-   "mae": 0.6428703703703699,
-   "actual_temperature_n": 54,
-   "coverage80": 0.7222222222222222,
+   "n": 55,
+   "brier": 0.43660918834030366,
+   "market_brier": 0.3629336408494816,
+   "log_loss": 0.7313913461202288,
+   "bias": 0.16099999999999903,
+   "mae": 0.6575454545454541,
+   "actual_temperature_n": 55,
+   "coverage80": 0.7272727272727273,
    "reliability": [
     {
      "bin": 0,
-     "n": 197,
-     "forecast": 0.011918658112217508,
+     "n": 200,
+     "forecast": 0.012111361665603438,
      "observed": 0
     },
     {
      "bin": 1,
-     "n": 31,
-     "forecast": 0.1548753991304403,
-     "observed": 0.0967741935483871
+     "n": 32,
+     "forecast": 0.15457382601502442,
+     "observed": 0.09375
     },
     {
      "bin": 2,
-     "n": 20,
-     "forecast": 0.2592042687002075,
-     "observed": 0.35
+     "n": 21,
+     "forecast": 0.25729305578007794,
+     "observed": 0.38095238095238093
     },
     {
      "bin": 3,
@@ -17238,9 +17250,9 @@
     },
     {
      "bin": 5,
-     "n": 8,
-     "forecast": 0.5670113684236788,
-     "observed": 0.625
+     "n": 9,
+     "forecast": 0.5663889339512194,
+     "observed": 0.5555555555555556
     },
     {
      "bin": 6,
@@ -17267,9 +17279,9 @@
      "observed": 1
     }
    ],
-   "distinct_dates": 54,
+   "distinct_dates": 55,
    "effective_sample_note": "Descriptive scores; observations within and across dates may be correlated.",
-   "brier_skill": -0.20021300083307536
+   "brier_skill": -0.20300005069350213
   },
   {
    "city": "Seattle",
@@ -17497,10 +17509,10 @@
    "city": "Seattle",
    "kind": "rain",
    "horizon": "morning",
-   "n": 66,
-   "brier": 0.06064054393613435,
-   "market_brier": 0.040324621212121214,
-   "log_loss": 0.21222727746307235,
+   "n": 67,
+   "brier": 0.05974331928660195,
+   "market_brier": 0.03972313432835821,
+   "log_loss": 0.20940616535541115,
    "bias": null,
    "mae": null,
    "actual_temperature_n": 0,
@@ -17562,14 +17574,14 @@
     },
     {
      "bin": 9,
-     "n": 8,
-     "forecast": 0.9680766783425303,
+     "n": 9,
+     "forecast": 0.9690742226842575,
      "observed": 1
     }
    ],
-   "distinct_dates": 66,
+   "distinct_dates": 67,
    "effective_sample_note": "Descriptive scores; observations within and across dates may be correlated.",
-   "brier_skill": -0.5038093877471155
+   "brier_skill": -0.5039930835455599
   },
   {
    "city": "Seattle",
@@ -17779,20 +17791,20 @@
    "city": "Seattle",
    "kind": "temperature",
    "horizon": "morning",
-   "n": 65,
-   "brier": 0.8079762050730502,
-   "market_brier": 0.5599844287899732,
-   "log_loss": 1.6080413183893159,
-   "bias": 1.4198205128205128,
-   "mae": 2.109025641025641,
-   "actual_temperature_n": 65,
-   "coverage80": 0.676923076923077,
+   "n": 66,
+   "brier": 0.8169047201507407,
+   "market_brier": 0.565462644996092,
+   "log_loss": 1.63158304047706,
+   "bias": 1.4407323232323233,
+   "mae": 2.1194949494949493,
+   "actual_temperature_n": 66,
+   "coverage80": 0.6666666666666666,
    "reliability": [
     {
      "bin": 0,
-     "n": 188,
-     "forecast": 0.019351226994665356,
-     "observed": 0.047872340425531915
+     "n": 192,
+     "forecast": 0.01918468289545263,
+     "observed": 0.052083333333333336
     },
     {
      "bin": 1,
@@ -17808,9 +17820,9 @@
     },
     {
      "bin": 3,
-     "n": 42,
-     "forecast": 0.33783532629437585,
-     "observed": 0.21428571428571427
+     "n": 43,
+     "forecast": 0.3385017109965553,
+     "observed": 0.20930232558139536
     },
     {
      "bin": 4,
@@ -17820,9 +17832,9 @@
     },
     {
      "bin": 5,
-     "n": 12,
-     "forecast": 0.5308781435156136,
-     "observed": 0.25
+     "n": 13,
+     "forecast": 0.5352784163668809,
+     "observed": 0.23076923076923078
     },
     {
      "bin": 6,
@@ -17849,9 +17861,9 @@
      "observed": 0.6666666666666666
     }
    ],
-   "distinct_dates": 65,
+   "distinct_dates": 66,
    "effective_sample_note": "Descriptive scores; observations within and across dates may be correlated.",
-   "brier_skill": -0.4428547715495288
+   "brier_skill": -0.44466611080275054
   },
   {
    "city": "Seattle",
@@ -18073,32 +18085,32 @@
    "city": "Seattle",
    "kind": "temperature_low",
    "horizon": "morning",
-   "n": 54,
-   "brier": 0.4318544883504237,
-   "market_brier": 0.44297522683623386,
-   "log_loss": 0.7782976740097826,
-   "bias": -0.19578703703703687,
-   "mae": 0.9207870370370372,
-   "actual_temperature_n": 54,
-   "coverage80": 0.7222222222222222,
+   "n": 55,
+   "brier": 0.4405960758293135,
+   "market_brier": 0.4454078083673229,
+   "log_loss": 0.78879097902155,
+   "bias": -0.1717727272727271,
+   "mae": 0.9245000000000002,
+   "actual_temperature_n": 55,
+   "coverage80": 0.7090909090909091,
    "reliability": [
     {
      "bin": 0,
-     "n": 203,
-     "forecast": 0.009254244043263514,
-     "observed": 0.014778325123152709
+     "n": 206,
+     "forecast": 0.009212942784247063,
+     "observed": 0.014563106796116505
     },
     {
      "bin": 1,
-     "n": 21,
-     "forecast": 0.15223984652862518,
-     "observed": 0.19047619047619047
+     "n": 22,
+     "forecast": 0.1515738976033059,
+     "observed": 0.18181818181818182
     },
     {
      "bin": 2,
-     "n": 20,
-     "forecast": 0.24928097625548115,
-     "observed": 0.1
+     "n": 21,
+     "forecast": 0.24968838418891157,
+     "observed": 0.14285714285714285
     },
     {
      "bin": 3,
@@ -18114,9 +18126,9 @@
     },
     {
      "bin": 5,
-     "n": 7,
-     "forecast": 0.5397438275060026,
-     "observed": 0.42857142857142855
+     "n": 8,
+     "forecast": 0.5454408258425619,
+     "observed": 0.375
     },
     {
      "bin": 6,
@@ -18143,9 +18155,9 @@
      "observed": 1
     }
    ],
-   "distinct_dates": 54,
+   "distinct_dates": 55,
    "effective_sample_note": "Descriptive scores; observations within and across dates may be correlated.",
-   "brier_skill": 0.02510465103259918
+   "brier_skill": 0.010802982003497497
   },
   {
    "city": "Trenton",
@@ -18211,10 +18223,10 @@
    "city": "Trenton",
    "kind": "rain",
    "horizon": "day_ahead",
-   "n": 72,
-   "brier": 0.04868329842340552,
-   "market_brier": 0.041368055555555554,
-   "log_loss": 0.1653914760407496,
+   "n": 73,
+   "brier": 0.0480185183810319,
+   "market_brier": 0.04080171232876712,
+   "log_loss": 0.163297096985032,
    "bias": null,
    "mae": null,
    "actual_temperature_n": 0,
@@ -18222,8 +18234,8 @@
    "reliability": [
     {
      "bin": 0,
-     "n": 43,
-     "forecast": 0.021290688244099083,
+     "n": 44,
+     "forecast": 0.0210891721943726,
      "observed": 0
     },
     {
@@ -18275,9 +18287,9 @@
      "observed": 1
     }
    ],
-   "distinct_dates": 72,
+   "distinct_dates": 73,
    "effective_sample_note": "Descriptive scores; observations within and across dates may be correlated.",
-   "brier_skill": -0.17683313294785874
+   "brier_skill": -0.17687507803873692
   },
   {
    "city": "Trenton",
@@ -19087,10 +19099,10 @@
    "city": "Washington DC",
    "kind": "rain",
    "horizon": "day_ahead",
-   "n": 72,
-   "brier": 0.08569571176896366,
-   "market_brier": 0.06247604166666667,
-   "log_loss": 0.2644822867864894,
+   "n": 73,
+   "brier": 0.08452216630991538,
+   "market_brier": 0.06162054794520548,
+   "log_loss": 0.26093046593103936,
    "bias": null,
    "mae": null,
    "actual_temperature_n": 0,
@@ -19098,8 +19110,8 @@
    "reliability": [
     {
      "bin": 0,
-     "n": 40,
-     "forecast": 0.018207117178714392,
+     "n": 41,
+     "forecast": 0.017889525809465984,
      "observed": 0
     },
     {
@@ -19157,9 +19169,9 @@
      "observed": 1
     }
    ],
-   "distinct_dates": 72,
+   "distinct_dates": 73,
    "effective_sample_note": "Descriptive scores; observations within and across dates may be correlated.",
-   "brier_skill": -0.3716571902263386
+   "brier_skill": -0.37165554556695257
   },
   {
    "city": "Washington DC",
@@ -179532,6 +179544,30 @@
    "quantiles": null
   },
   {
+   "city": "New York",
+   "date": "2026-12-03",
+   "kind": "rain",
+   "horizon": "day_ahead",
+   "model_version": "2",
+   "model_fingerprint": "a215f306a8c2636eaa184e5a7c7655247ccd0e1e1400b5c6f323e13d30c58aa4",
+   "issued_at": "2026-12-02T11:04:22.197982+00:00",
+   "snapshot_id": "2026-12-02T110422.197987Z-418ed001",
+   "brier": 0.0001543553301311363,
+   "market_brier": 2.5e-05,
+   "log_loss": 0.012501804973363197,
+   "pairs": [
+    [
+     0.012423982056133867,
+     0
+    ]
+   ],
+   "actual": null,
+   "median": null,
+   "error": null,
+   "covered80": null,
+   "quantiles": null
+  },
+  {
    "city": "Newark",
    "date": "2026-12-02",
    "kind": "rain",
@@ -179556,10 +179592,58 @@
    "quantiles": null
   },
   {
+   "city": "Newark",
+   "date": "2026-12-03",
+   "kind": "rain",
+   "horizon": "day_ahead",
+   "model_version": "2",
+   "model_fingerprint": "a215f306a8c2636eaa184e5a7c7655247ccd0e1e1400b5c6f323e13d30c58aa4",
+   "issued_at": "2026-12-02T11:04:22.197982+00:00",
+   "snapshot_id": "2026-12-02T110422.197987Z-418ed001",
+   "brier": 0.00015484244208520477,
+   "market_brier": 2.5e-05,
+   "log_loss": 0.012521639850671382,
+   "pairs": [
+    [
+     0.012443570311016238,
+     0
+    ]
+   ],
+   "actual": null,
+   "median": null,
+   "error": null,
+   "covered80": null,
+   "quantiles": null
+  },
+  {
    "city": "Trenton",
    "date": "2026-12-02",
    "kind": "rain",
    "horizon": "morning",
+   "model_version": "2",
+   "model_fingerprint": "a215f306a8c2636eaa184e5a7c7655247ccd0e1e1400b5c6f323e13d30c58aa4",
+   "issued_at": "2026-12-02T11:04:22.197982+00:00",
+   "snapshot_id": "2026-12-02T110422.197987Z-418ed001",
+   "brier": 0.0001543553301311363,
+   "market_brier": 2.5e-05,
+   "log_loss": 0.012501804973363197,
+   "pairs": [
+    [
+     0.012423982056133867,
+     0
+    ]
+   ],
+   "actual": null,
+   "median": null,
+   "error": null,
+   "covered80": null,
+   "quantiles": null
+  },
+  {
+   "city": "Trenton",
+   "date": "2026-12-03",
+   "kind": "rain",
+   "horizon": "day_ahead",
    "model_version": "2",
    "model_fingerprint": "a215f306a8c2636eaa184e5a7c7655247ccd0e1e1400b5c6f323e13d30c58aa4",
    "issued_at": "2026-12-02T11:04:22.197982+00:00",
@@ -179604,6 +179688,30 @@
    "quantiles": null
   },
   {
+   "city": "Philadelphia",
+   "date": "2026-12-03",
+   "kind": "rain",
+   "horizon": "day_ahead",
+   "model_version": "2",
+   "model_fingerprint": "a215f306a8c2636eaa184e5a7c7655247ccd0e1e1400b5c6f323e13d30c58aa4",
+   "issued_at": "2026-12-02T11:04:22.197982+00:00",
+   "snapshot_id": "2026-12-02T110422.197987Z-418ed001",
+   "brier": 4.387090163539467e-05,
+   "market_brier": 2.5e-05,
+   "log_loss": 0.006645544071262427,
+   "pairs": [
+    [
+     0.006623511276913074,
+     0
+    ]
+   ],
+   "actual": null,
+   "median": null,
+   "error": null,
+   "covered80": null,
+   "quantiles": null
+  },
+  {
    "city": "Boston",
    "date": "2026-12-02",
    "kind": "rain",
@@ -179618,6 +179726,30 @@
    "pairs": [
     [
      0.016772492955114005,
+     0
+    ]
+   ],
+   "actual": null,
+   "median": null,
+   "error": null,
+   "covered80": null,
+   "quantiles": null
+  },
+  {
+   "city": "Boston",
+   "date": "2026-12-03",
+   "kind": "rain",
+   "horizon": "day_ahead",
+   "model_version": "2",
+   "model_fingerprint": "a215f306a8c2636eaa184e5a7c7655247ccd0e1e1400b5c6f323e13d30c58aa4",
+   "issued_at": "2026-12-02T11:04:22.197982+00:00",
+   "snapshot_id": "2026-12-02T110422.197987Z-418ed001",
+   "brier": 0.00023649506868343676,
+   "market_brier": 2.5e-05,
+   "log_loss": 0.015497870163493022,
+   "pairs": [
+    [
+     0.015378396167462872,
      0
     ]
    ],
@@ -179652,6 +179784,30 @@
    "quantiles": null
   },
   {
+   "city": "Washington DC",
+   "date": "2026-12-03",
+   "kind": "rain",
+   "horizon": "day_ahead",
+   "model_version": "2",
+   "model_fingerprint": "a215f306a8c2636eaa184e5a7c7655247ccd0e1e1400b5c6f323e13d30c58aa4",
+   "issued_at": "2026-12-02T11:04:22.197982+00:00",
+   "snapshot_id": "2026-12-02T110422.197987Z-418ed001",
+   "brier": 2.689325843863157e-05,
+   "market_brier": 2.5e-05,
+   "log_loss": 0.005199364338637519,
+   "pairs": [
+    [
+     0.0051858710395295765,
+     0
+    ]
+   ],
+   "actual": null,
+   "median": null,
+   "error": null,
+   "covered80": null,
+   "quantiles": null
+  },
+  {
    "city": "Atlanta",
    "date": "2026-12-02",
    "kind": "rain",
@@ -179676,6 +179832,30 @@
    "quantiles": null
   },
   {
+   "city": "Atlanta",
+   "date": "2026-12-03",
+   "kind": "rain",
+   "horizon": "day_ahead",
+   "model_version": "2",
+   "model_fingerprint": "a215f306a8c2636eaa184e5a7c7655247ccd0e1e1400b5c6f323e13d30c58aa4",
+   "issued_at": "2026-12-02T11:04:22.197982+00:00",
+   "snapshot_id": "2026-12-02T110422.197987Z-418ed001",
+   "brier": 0.02450490021615766,
+   "market_brier": 0.0012250000000000002,
+   "log_loss": 0.17024328663066626,
+   "pairs": [
+    [
+     0.1565404108087035,
+     0
+    ]
+   ],
+   "actual": null,
+   "median": null,
+   "error": null,
+   "covered80": null,
+   "quantiles": null
+  },
+  {
    "city": "Miami",
    "date": "2026-12-02",
    "kind": "rain",
@@ -179690,6 +179870,30 @@
    "pairs": [
     [
      0.4285029674922131,
+     0
+    ]
+   ],
+   "actual": null,
+   "median": null,
+   "error": null,
+   "covered80": null,
+   "quantiles": null
+  },
+  {
+   "city": "Miami",
+   "date": "2026-12-03",
+   "kind": "rain",
+   "horizon": "day_ahead",
+   "model_version": "2",
+   "model_fingerprint": "a215f306a8c2636eaa184e5a7c7655247ccd0e1e1400b5c6f323e13d30c58aa4",
+   "issued_at": "2026-12-02T11:04:22.197982+00:00",
+   "snapshot_id": "2026-12-02T110422.197987Z-418ed001",
+   "brier": 0.20306949733418808,
+   "market_brier": 0.08702499999999999,
+   "log_loss": 0.5989873540619158,
+   "pairs": [
+    [
+     0.45063233054696383,
      0
     ]
    ],
@@ -180003,6 +180207,318 @@
     [
      0.34755072692284755,
      0
+    ]
+   ],
+   "actual": null,
+   "median": null,
+   "error": null,
+   "covered80": null,
+   "quantiles": null
+  },
+  {
+   "city": "Chicago",
+   "date": "2026-12-03",
+   "kind": "rain",
+   "horizon": "morning",
+   "model_version": "2",
+   "model_fingerprint": "a215f306a8c2636eaa184e5a7c7655247ccd0e1e1400b5c6f323e13d30c58aa4",
+   "issued_at": "2026-12-03T13:37:49.760875+00:00",
+   "snapshot_id": "2026-12-03T133749.760881Z-30a2b0e3",
+   "brier": 0.15358421535012298,
+   "market_brier": 0.000225,
+   "log_loss": 0.497413010782237,
+   "pairs": [
+    [
+     0.39189822065189706,
+     0
+    ]
+   ],
+   "actual": null,
+   "median": null,
+   "error": null,
+   "covered80": null,
+   "quantiles": null
+  },
+  {
+   "city": "Minneapolis",
+   "date": "2026-12-03",
+   "kind": "rain",
+   "horizon": "morning",
+   "model_version": "2",
+   "model_fingerprint": "a215f306a8c2636eaa184e5a7c7655247ccd0e1e1400b5c6f323e13d30c58aa4",
+   "issued_at": "2026-12-03T13:37:49.760875+00:00",
+   "snapshot_id": "2026-12-03T133749.760881Z-30a2b0e3",
+   "brier": 0.11733652663146926,
+   "market_brier": 0.005625,
+   "log_loss": 0.41937773636885417,
+   "pairs": [
+    [
+     0.34254419661040714,
+     0
+    ]
+   ],
+   "actual": null,
+   "median": null,
+   "error": null,
+   "covered80": null,
+   "quantiles": null
+  },
+  {
+   "city": "Dallas",
+   "date": "2026-12-03",
+   "kind": "rain",
+   "horizon": "morning",
+   "model_version": "2",
+   "model_fingerprint": "a215f306a8c2636eaa184e5a7c7655247ccd0e1e1400b5c6f323e13d30c58aa4",
+   "issued_at": "2026-12-03T13:37:49.760875+00:00",
+   "snapshot_id": "2026-12-03T133749.760881Z-30a2b0e3",
+   "brier": 0.007731316248051767,
+   "market_brier": 2.5000000000000045e-05,
+   "log_loss": 0.09203623906541124,
+   "pairs": [
+    [
+     0.912072096305827,
+     1
+    ]
+   ],
+   "actual": null,
+   "median": null,
+   "error": null,
+   "covered80": null,
+   "quantiles": null
+  },
+  {
+   "city": "Houston",
+   "date": "2026-12-03",
+   "kind": "rain",
+   "horizon": "morning",
+   "model_version": "2",
+   "model_fingerprint": "a215f306a8c2636eaa184e5a7c7655247ccd0e1e1400b5c6f323e13d30c58aa4",
+   "issued_at": "2026-12-03T13:37:49.760875+00:00",
+   "snapshot_id": "2026-12-03T133749.760881Z-30a2b0e3",
+   "brier": 0.007323419647326324,
+   "market_brier": 2.5000000000000045e-05,
+   "log_loss": 0.08946199274380398,
+   "pairs": [
+    [
+     0.9144230191738086,
+     1
+    ]
+   ],
+   "actual": null,
+   "median": null,
+   "error": null,
+   "covered80": null,
+   "quantiles": null
+  },
+  {
+   "city": "Austin",
+   "date": "2026-12-03",
+   "kind": "rain",
+   "horizon": "morning",
+   "model_version": "2",
+   "model_fingerprint": "a215f306a8c2636eaa184e5a7c7655247ccd0e1e1400b5c6f323e13d30c58aa4",
+   "issued_at": "2026-12-03T13:37:49.760875+00:00",
+   "snapshot_id": "2026-12-03T133749.760881Z-30a2b0e3",
+   "brier": 0.0995110127767807,
+   "market_brier": 2.5000000000000045e-05,
+   "log_loss": 0.3789989402023379,
+   "pairs": [
+    [
+     0.6845463381465026,
+     1
+    ]
+   ],
+   "actual": null,
+   "median": null,
+   "error": null,
+   "covered80": null,
+   "quantiles": null
+  },
+  {
+   "city": "San Antonio",
+   "date": "2026-12-03",
+   "kind": "rain",
+   "horizon": "morning",
+   "model_version": "2",
+   "model_fingerprint": "a215f306a8c2636eaa184e5a7c7655247ccd0e1e1400b5c6f323e13d30c58aa4",
+   "issued_at": "2026-12-03T13:37:49.760875+00:00",
+   "snapshot_id": "2026-12-03T133749.760881Z-30a2b0e3",
+   "brier": 0.31223472641839695,
+   "market_brier": 0.06760000000000001,
+   "log_loss": 0.8182109276057268,
+   "pairs": [
+    [
+     0.5587796760963993,
+     0
+    ]
+   ],
+   "actual": null,
+   "median": null,
+   "error": null,
+   "covered80": null,
+   "quantiles": null
+  },
+  {
+   "city": "Oklahoma City",
+   "date": "2026-12-03",
+   "kind": "rain",
+   "horizon": "morning",
+   "model_version": "2",
+   "model_fingerprint": "a215f306a8c2636eaa184e5a7c7655247ccd0e1e1400b5c6f323e13d30c58aa4",
+   "issued_at": "2026-12-03T13:37:49.760875+00:00",
+   "snapshot_id": "2026-12-03T133749.760881Z-30a2b0e3",
+   "brier": 0.0017916567733102697,
+   "market_brier": 2.5000000000000045e-05,
+   "log_loss": 0.04324990492614445,
+   "pairs": [
+    [
+     0.9576720332013187,
+     1
+    ]
+   ],
+   "actual": null,
+   "median": null,
+   "error": null,
+   "covered80": null,
+   "quantiles": null
+  },
+  {
+   "city": "New Orleans",
+   "date": "2026-12-03",
+   "kind": "rain",
+   "horizon": "morning",
+   "model_version": "2",
+   "model_fingerprint": "a215f306a8c2636eaa184e5a7c7655247ccd0e1e1400b5c6f323e13d30c58aa4",
+   "issued_at": "2026-12-03T13:37:49.760875+00:00",
+   "snapshot_id": "2026-12-03T133749.760881Z-30a2b0e3",
+   "brier": 0.01470103078456466,
+   "market_brier": 0.03609999999999998,
+   "log_loss": 0.12925234065605531,
+   "pairs": [
+    [
+     0.8787521926607963,
+     1
+    ]
+   ],
+   "actual": null,
+   "median": null,
+   "error": null,
+   "covered80": null,
+   "quantiles": null
+  },
+  {
+   "city": "Denver",
+   "date": "2026-12-03",
+   "kind": "rain",
+   "horizon": "morning",
+   "model_version": "2",
+   "model_fingerprint": "a215f306a8c2636eaa184e5a7c7655247ccd0e1e1400b5c6f323e13d30c58aa4",
+   "issued_at": "2026-12-03T13:37:49.760875+00:00",
+   "snapshot_id": "2026-12-03T133749.760881Z-30a2b0e3",
+   "brier": 0.00010236569719647065,
+   "market_brier": 2.5000000000000045e-05,
+   "log_loss": 0.010169124170031693,
+   "pairs": [
+    [
+     0.9898824065511372,
+     1
+    ]
+   ],
+   "actual": null,
+   "median": null,
+   "error": null,
+   "covered80": null,
+   "quantiles": null
+  },
+  {
+   "city": "Las Vegas",
+   "date": "2026-12-03",
+   "kind": "rain",
+   "horizon": "morning",
+   "model_version": "2",
+   "model_fingerprint": "a215f306a8c2636eaa184e5a7c7655247ccd0e1e1400b5c6f323e13d30c58aa4",
+   "issued_at": "2026-12-03T13:37:49.760875+00:00",
+   "snapshot_id": "2026-12-03T133749.760881Z-30a2b0e3",
+   "brier": 0.10875294901172393,
+   "market_brier": 0.015625,
+   "log_loss": 0.40014496550686307,
+   "pairs": [
+    [
+     0.32977712020654787,
+     0
+    ]
+   ],
+   "actual": null,
+   "median": null,
+   "error": null,
+   "covered80": null,
+   "quantiles": null
+  },
+  {
+   "city": "Los Angeles",
+   "date": "2026-12-03",
+   "kind": "rain",
+   "horizon": "morning",
+   "model_version": "2",
+   "model_fingerprint": "a215f306a8c2636eaa184e5a7c7655247ccd0e1e1400b5c6f323e13d30c58aa4",
+   "issued_at": "2026-12-03T13:37:49.760875+00:00",
+   "snapshot_id": "2026-12-03T133749.760881Z-30a2b0e3",
+   "brier": 0.3164368980987225,
+   "market_brier": 0.366025,
+   "log_loss": 0.826740842768315,
+   "pairs": [
+    [
+     0.5625272420947474,
+     0
+    ]
+   ],
+   "actual": null,
+   "median": null,
+   "error": null,
+   "covered80": null,
+   "quantiles": null
+  },
+  {
+   "city": "San Francisco",
+   "date": "2026-12-03",
+   "kind": "rain",
+   "horizon": "morning",
+   "model_version": "2",
+   "model_fingerprint": "a215f306a8c2636eaa184e5a7c7655247ccd0e1e1400b5c6f323e13d30c58aa4",
+   "issued_at": "2026-12-03T13:37:49.760875+00:00",
+   "snapshot_id": "2026-12-03T133749.760881Z-30a2b0e3",
+   "brier": 0.00023908006652982247,
+   "market_brier": 2.5000000000000045e-05,
+   "log_loss": 0.015583000891420416,
+   "pairs": [
+    [
+     0.9845377858464636,
+     1
+    ]
+   ],
+   "actual": null,
+   "median": null,
+   "error": null,
+   "covered80": null,
+   "quantiles": null
+  },
+  {
+   "city": "Seattle",
+   "date": "2026-12-03",
+   "kind": "rain",
+   "horizon": "morning",
+   "model_version": "2",
+   "model_fingerprint": "a215f306a8c2636eaa184e5a7c7655247ccd0e1e1400b5c6f323e13d30c58aa4",
+   "issued_at": "2026-12-03T13:37:49.760875+00:00",
+   "snapshot_id": "2026-12-03T133749.760881Z-30a2b0e3",
+   "brier": 0.0005264924174631342,
+   "market_brier": 2.5000000000000045e-05,
+   "log_loss": 0.02321276624977126,
+   "pairs": [
+    [
+     0.9770545774180746,
+     1
     ]
    ],
    "actual": null,
@@ -512289,6 +512805,906 @@
     42.95188604728804,
     43.70461472344837,
     44.18830251558036
+   ]
+  },
+  {
+   "city": "Chicago",
+   "date": "2026-12-03",
+   "kind": "temperature_low",
+   "horizon": "morning",
+   "model_version": "2",
+   "model_fingerprint": "23df91f31ffa03fbb44d9d4538cc360ae056144bbc522a7ba91ff2e6b5f6bad4",
+   "issued_at": "2026-12-03T13:42:27.286239+00:00",
+   "snapshot_id": "2026-12-03T134227.286248Z-b73aa310",
+   "brier": 0.19593877171954868,
+   "market_brier": 0.1023239680887964,
+   "log_loss": 0.38273761013875923,
+   "pairs": [
+    [
+     0.0,
+     0
+    ],
+    [
+     1.6819878823071122e-13,
+     0
+    ],
+    [
+     7.972513859089148e-07,
+     0
+    ],
+    [
+     0.01026696780745514,
+     0
+    ],
+    [
+     0.3077404113900345,
+     0
+    ],
+    [
+     0.6819918235509563,
+     1
+    ]
+   ],
+   "actual": 48.0,
+   "median": 48.0125,
+   "error": -0.012500000000002842,
+   "covered80": true,
+   "quantiles": [
+    45.49411342269161,
+    45.713954552455476,
+    46.3029084156874,
+    46.623235432792335,
+    47.03473425690984,
+    47.44137751122466,
+    47.7669101321495,
+    48.0125,
+    48.15929732477205,
+    48.2899890968477,
+    48.4523952307741,
+    48.64161083296508,
+    48.7,
+    48.7,
+    48.7
+   ]
+  },
+  {
+   "city": "Minneapolis",
+   "date": "2026-12-03",
+   "kind": "temperature_low",
+   "horizon": "morning",
+   "model_version": "2",
+   "model_fingerprint": "23df91f31ffa03fbb44d9d4538cc360ae056144bbc522a7ba91ff2e6b5f6bad4",
+   "issued_at": "2026-12-03T13:42:27.286239+00:00",
+   "snapshot_id": "2026-12-03T134227.286248Z-b73aa310",
+   "brier": 0.18439098037513182,
+   "market_brier": 0.02019032921810701,
+   "log_loss": 0.4010843281457535,
+   "pairs": [
+    [
+     1.973926111509261e-06,
+     0
+    ],
+    [
+     0.0014915118524009285,
+     0
+    ],
+    [
+     0.061673905698581166,
+     0
+    ],
+    [
+     0.2672390154519699,
+     0
+    ],
+    [
+     0.6695935930709365,
+     1
+    ],
+    [
+     0.0,
+     0
+    ]
+   ],
+   "actual": 37.0,
+   "median": 36.975,
+   "error": 0.02499999999999858,
+   "covered80": true,
+   "quantiles": [
+    33.281415924227765,
+    33.6128364979968,
+    34.332142722985864,
+    34.96954033247498,
+    35.74315947746745,
+    36.36734609849961,
+    36.80361567092842,
+    36.975,
+    37.20515257212284,
+    37.37696505082095,
+    37.566919653752066,
+    37.9,
+    37.9,
+    37.9,
+    37.9
+   ]
+  },
+  {
+   "city": "Dallas",
+   "date": "2026-12-03",
+   "kind": "temperature_low",
+   "horizon": "morning",
+   "model_version": "2",
+   "model_fingerprint": "23df91f31ffa03fbb44d9d4538cc360ae056144bbc522a7ba91ff2e6b5f6bad4",
+   "issued_at": "2026-12-03T13:42:27.286239+00:00",
+   "snapshot_id": "2026-12-03T134227.286248Z-b73aa310",
+   "brier": 1.5254112745828272,
+   "market_brier": 0.5879224376731301,
+   "log_loss": 5.488966125056386,
+   "pairs": [
+    [
+     1.8024309822450846e-10,
+     0
+    ],
+    [
+     4.184917459404414e-06,
+     0
+    ],
+    [
+     0.004132114055799774,
+     1
+    ],
+    [
+     0.16268340632970268,
+     0
+    ],
+    [
+     0.6995193221677387,
+     0
+    ],
+    [
+     0.13366097234905627,
+     0
+    ]
+   ],
+   "actual": 57.0,
+   "median": 61.61750000000001,
+   "error": -4.617500000000007,
+   "covered80": false,
+   "quantiles": [
+    58.84648113885384,
+    59.14690657476562,
+    59.67916089540762,
+    60.145986480405114,
+    60.67579055097808,
+    61.05888374067165,
+    61.31854016198419,
+    61.61750000000001,
+    61.854113330606104,
+    62.07409470174883,
+    62.38917351972271,
+    62.55623427445735,
+    62.56,
+    62.56,
+    62.56
+   ]
+  },
+  {
+   "city": "Houston",
+   "date": "2026-12-03",
+   "kind": "temperature_low",
+   "horizon": "morning",
+   "model_version": "2",
+   "model_fingerprint": "23df91f31ffa03fbb44d9d4538cc360ae056144bbc522a7ba91ff2e6b5f6bad4",
+   "issued_at": "2026-12-03T13:42:27.286239+00:00",
+   "snapshot_id": "2026-12-03T134227.286248Z-b73aa310",
+   "brier": 0.00019999999962986976,
+   "market_brier": 0.0014898116109188766,
+   "log_loss": 0.010050335844154719,
+   "pairs": [
+    [
+     0.0,
+     0
+    ],
+    [
+     0.0,
+     0
+    ],
+    [
+     0.009999999990746744,
+     0
+    ],
+    [
+     0.9900000000092533,
+     1
+    ],
+    [
+     0.0,
+     0
+    ],
+    [
+     0.0,
+     0
+    ]
+   ],
+   "actual": 66.0,
+   "median": 66.2,
+   "error": -0.20000000000000284,
+   "covered80": true,
+   "quantiles": [
+    65.5,
+    65.58202525420653,
+    65.70506218340347,
+    65.81438007411764,
+    65.94675547479605,
+    66.04220745171568,
+    66.12376764715438,
+    66.2,
+    66.27623235284562,
+    66.35779254828432,
+    66.45324452520396,
+    66.58561992588237,
+    66.69493781659652,
+    66.7,
+    66.7
+   ]
+  },
+  {
+   "city": "Austin",
+   "date": "2026-12-03",
+   "kind": "temperature_low",
+   "horizon": "morning",
+   "model_version": "2",
+   "model_fingerprint": "23df91f31ffa03fbb44d9d4538cc360ae056144bbc522a7ba91ff2e6b5f6bad4",
+   "issued_at": "2026-12-03T13:42:27.286239+00:00",
+   "snapshot_id": "2026-12-03T134227.286248Z-b73aa310",
+   "brier": 0.9362897467176323,
+   "market_brier": 1.1755190644585274,
+   "log_loss": 1.7673730663324687,
+   "pairs": [
+    [
+     0.0059388046764233815,
+     0
+    ],
+    [
+     0.03886540234150197,
+     0
+    ],
+    [
+     0.11698074971821705,
+     0
+    ],
+    [
+     0.2605006080022095,
+     0
+    ],
+    [
+     0.1707810305186973,
+     1
+    ],
+    [
+     0.4069334047429508,
+     0
+    ]
+   ],
+   "actual": 62.0,
+   "median": 62.6,
+   "error": -0.6000000000000014,
+   "covered80": true,
+   "quantiles": [
+    55.88366476551057,
+    56.43582960616583,
+    57.722914163715025,
+    58.83335011632383,
+    59.91233425565592,
+    60.502006794694154,
+    61.184561547289725,
+    62.6,
+    63.567049452614235,
+    64.15460653569794,
+    64.87727581205277,
+    66.47684718030995,
+    66.7,
+    66.7,
+    66.7
+   ]
+  },
+  {
+   "city": "San Antonio",
+   "date": "2026-12-03",
+   "kind": "temperature_low",
+   "horizon": "morning",
+   "model_version": "2",
+   "model_fingerprint": "23df91f31ffa03fbb44d9d4538cc360ae056144bbc522a7ba91ff2e6b5f6bad4",
+   "issued_at": "2026-12-03T13:42:27.286239+00:00",
+   "snapshot_id": "2026-12-03T134227.286248Z-b73aa310",
+   "brier": 0.8668278663601899,
+   "market_brier": 0.5660770031217481,
+   "log_loss": 1.7555690263666024,
+   "pairs": [
+    [
+     0.005681745886186806,
+     0
+    ],
+    [
+     0.11216464254265884,
+     0
+    ],
+    [
+     0.17280888149947204,
+     1
+    ],
+    [
+     0.21255318709200766,
+     0
+    ],
+    [
+     0.27475629718608274,
+     0
+    ],
+    [
+     0.2220352457935919,
+     0
+    ]
+   ],
+   "actual": 60.0,
+   "median": 62.475,
+   "error": -2.4750000000000014,
+   "covered80": true,
+   "quantiles": [
+    56.72162114470073,
+    57.016365689467584,
+    57.44131187309125,
+    58.19497226385862,
+    59.90415693927652,
+    60.56141940310749,
+    61.665621661864144,
+    62.475,
+    63.254190740023176,
+    63.7169065388855,
+    64.72132638101223,
+    66.37390930996887,
+    66.7,
+    66.7,
+    66.7
+   ]
+  },
+  {
+   "city": "Oklahoma City",
+   "date": "2026-12-03",
+   "kind": "temperature_low",
+   "horizon": "morning",
+   "model_version": "2",
+   "model_fingerprint": "23df91f31ffa03fbb44d9d4538cc360ae056144bbc522a7ba91ff2e6b5f6bad4",
+   "issued_at": "2026-12-03T13:42:27.286239+00:00",
+   "snapshot_id": "2026-12-03T134227.286248Z-b73aa310",
+   "brier": 0.1057588575574246,
+   "market_brier": 1.0941057965263574,
+   "log_loss": 0.26260892799596725,
+   "pairs": [
+    [
+     2.993161274389422e-13,
+     0
+    ],
+    [
+     2.3509227897733354e-07,
+     0
+    ],
+    [
+     0.0020173086451039657,
+     0
+    ],
+    [
+     0.22893986672446845,
+     0
+    ],
+    [
+     0.7690425895378493,
+     1
+    ],
+    [
+     0.0,
+     0
+    ]
+   ],
+   "actual": 56.0,
+   "median": 55.16250000000001,
+   "error": 0.8374999999999915,
+   "covered80": false,
+   "quantiles": [
+    53.00775433685437,
+    53.259846772776555,
+    53.60133693069589,
+    53.966997616200224,
+    54.40482977956206,
+    54.71225284569448,
+    54.877982576356956,
+    55.16250000000001,
+    55.38146929782834,
+    55.612747154305524,
+    55.747361525108246,
+    55.900000000000006,
+    55.900000000000006,
+    55.900000000000006,
+    55.900000000000006
+   ]
+  },
+  {
+   "city": "New Orleans",
+   "date": "2026-12-03",
+   "kind": "temperature_low",
+   "horizon": "morning",
+   "model_version": "2",
+   "model_fingerprint": "23df91f31ffa03fbb44d9d4538cc360ae056144bbc522a7ba91ff2e6b5f6bad4",
+   "issued_at": "2026-12-03T13:42:27.286239+00:00",
+   "snapshot_id": "2026-12-03T134227.286248Z-b73aa310",
+   "brier": 0.05423876696144825,
+   "market_brier": 0.0007208765859284903,
+   "log_loss": 0.17993996657994743,
+   "pairs": [
+    [
+     0.0,
+     0
+    ],
+    [
+     0.0,
+     0
+    ],
+    [
+     8.036311782699812e-09,
+     0
+    ],
+    [
+     0.8353203570439229,
+     1
+    ],
+    [
+     0.16467963491976523,
+     0
+    ],
+    [
+     0.0,
+     0
+    ]
+   ],
+   "actual": 57.0,
+   "median": 57.2,
+   "error": -0.20000000000000284,
+   "covered80": true,
+   "quantiles": [
+    56.5,
+    56.582025254206535,
+    56.70506218340347,
+    56.814380074117636,
+    56.94675547479604,
+    57.042207451715676,
+    57.12376764715439,
+    57.2,
+    57.27623235284562,
+    57.35779254828433,
+    57.453244525203964,
+    57.58561992588237,
+    57.69493781659653,
+    57.7,
+    57.7
+   ]
+  },
+  {
+   "city": "Denver",
+   "date": "2026-12-03",
+   "kind": "temperature_low",
+   "horizon": "morning",
+   "model_version": "2",
+   "model_fingerprint": "23df91f31ffa03fbb44d9d4538cc360ae056144bbc522a7ba91ff2e6b5f6bad4",
+   "issued_at": "2026-12-03T13:42:27.286239+00:00",
+   "snapshot_id": "2026-12-03T134227.286248Z-b73aa310",
+   "brier": 0.6151859612217396,
+   "market_brier": 0.6331902537558388,
+   "log_loss": 1.120080407088558,
+   "pairs": [
+    [
+     0.002550764489345936,
+     0
+    ],
+    [
+     0.050590247693874525,
+     0
+    ],
+    [
+     0.07339333103959436,
+     0
+    ],
+    [
+     0.23130535864095098,
+     0
+    ],
+    [
+     0.32625356046941867,
+     1
+    ],
+    [
+     0.31590673766681554,
+     0
+    ]
+   ],
+   "actual": 32.0,
+   "median": 32.325,
+   "error": -0.32500000000000284,
+   "covered80": true,
+   "quantiles": [
+    26.279952497208736,
+    26.728312683721207,
+    27.38824353984144,
+    29.16723154815882,
+    30.421336272164417,
+    31.116196751806587,
+    31.779760421442045,
+    32.325,
+    32.975034811284175,
+    33.5993002686473,
+    34.588897340331954,
+    35.512242111045424,
+    35.80117290403693,
+    36.07992764186837,
+    36.1
+   ]
+  },
+  {
+   "city": "Phoenix",
+   "date": "2026-12-03",
+   "kind": "temperature_low",
+   "horizon": "morning",
+   "model_version": "2",
+   "model_fingerprint": "23df91f31ffa03fbb44d9d4538cc360ae056144bbc522a7ba91ff2e6b5f6bad4",
+   "issued_at": "2026-12-03T13:42:27.286239+00:00",
+   "snapshot_id": "2026-12-03T134227.286248Z-b73aa310",
+   "brier": 0.6071865258779672,
+   "market_brier": 1.140378394275071,
+   "log_loss": 0.909388146226566,
+   "pairs": [
+    [
+     5.576095141179849e-13,
+     0
+    ],
+    [
+     6.590010219009734e-05,
+     0
+    ],
+    [
+     0.10857989375618751,
+     0
+    ],
+    [
+     0.48858362078118744,
+     0
+    ],
+    [
+     0.4027705853598773,
+     1
+    ],
+    [
+     0.0,
+     0
+    ]
+   ],
+   "actual": 52.0,
+   "median": 51.225,
+   "error": 0.7749999999999986,
+   "covered80": true,
+   "quantiles": [
+    48.40919677748741,
+    48.57478934420321,
+    48.848746132296306,
+    49.43756272746487,
+    50.159732068462986,
+    50.716439028671736,
+    50.98690980282462,
+    51.225,
+    51.50783621887251,
+    51.84222988116416,
+    52.06014553423746,
+    52.29330478097402,
+    52.3,
+    52.3,
+    52.3
+   ]
+  },
+  {
+   "city": "Las Vegas",
+   "date": "2026-12-03",
+   "kind": "temperature_low",
+   "horizon": "morning",
+   "model_version": "2",
+   "model_fingerprint": "23df91f31ffa03fbb44d9d4538cc360ae056144bbc522a7ba91ff2e6b5f6bad4",
+   "issued_at": "2026-12-03T13:42:27.286239+00:00",
+   "snapshot_id": "2026-12-03T134227.286248Z-b73aa310",
+   "brier": 0.21282690298408957,
+   "market_brier": 0.7512671029149316,
+   "log_loss": 0.4063183328776712,
+   "pairs": [
+    [
+     2.3474866495121205e-10,
+     0
+    ],
+    [
+     5.466676886722865e-07,
+     0
+    ],
+    [
+     0.00021607833540676635,
+     0
+    ],
+    [
+     0.01574095519240967,
+     0
+    ],
+    [
+     0.31794432682091606,
+     0
+    ],
+    [
+     0.6660980927488303,
+     1
+    ]
+   ],
+   "actual": 47.0,
+   "median": 47.175,
+   "error": -0.17499999999999716,
+   "covered80": true,
+   "quantiles": [
+    44.2602925011192,
+    44.662649635340195,
+    44.92099703518164,
+    45.24883147553162,
+    45.89897386689819,
+    46.384626636416726,
+    46.72494189575746,
+    47.175,
+    47.6103614825414,
+    47.994766606985586,
+    48.33345315949261,
+    48.7,
+    48.7,
+    48.7,
+    48.7
+   ]
+  },
+  {
+   "city": "Los Angeles",
+   "date": "2026-12-03",
+   "kind": "temperature_low",
+   "horizon": "morning",
+   "model_version": "2",
+   "model_fingerprint": "23df91f31ffa03fbb44d9d4538cc360ae056144bbc522a7ba91ff2e6b5f6bad4",
+   "issued_at": "2026-12-03T13:42:27.286239+00:00",
+   "snapshot_id": "2026-12-03T134227.286248Z-b73aa310",
+   "brier": 0.27507276902956473,
+   "market_brier": 0.42769376181474483,
+   "log_loss": 0.4634001962241176,
+   "pairs": [
+    [
+     0.0,
+     0
+    ],
+    [
+     0.0,
+     0
+    ],
+    [
+     4.3134712263137587e-07,
+     0
+    ],
+    [
+     0.6291408023472465,
+     1
+    ],
+    [
+     0.37085876630563086,
+     0
+    ],
+    [
+     0.0,
+     0
+    ]
+   ],
+   "actual": 55.0,
+   "median": 55.400000000000006,
+   "error": -0.4000000000000057,
+   "covered80": false,
+   "quantiles": [
+    54.6375,
+    54.75702525420654,
+    54.90506218340347,
+    55.01438007411764,
+    55.146755474796045,
+    55.24220745171568,
+    55.32376764715439,
+    55.400000000000006,
+    55.47623235284562,
+    55.55779254828433,
+    55.65324452520397,
+    55.78561992588237,
+    55.89493781659653,
+    55.900000000000006,
+    55.900000000000006
+   ]
+  },
+  {
+   "city": "San Diego",
+   "date": "2026-12-03",
+   "kind": "temperature_low",
+   "horizon": "morning",
+   "model_version": "2",
+   "model_fingerprint": "23df91f31ffa03fbb44d9d4538cc360ae056144bbc522a7ba91ff2e6b5f6bad4",
+   "issued_at": "2026-12-03T13:42:27.286239+00:00",
+   "snapshot_id": "2026-12-03T134227.286248Z-b73aa310",
+   "brier": 0.19241070164888296,
+   "market_brier": 0.17513536026655563,
+   "log_loss": 0.41203338552364677,
+   "pairs": [
+    [
+     1.1102230246251565e-16,
+     0
+    ],
+    [
+     4.058735736389707e-09,
+     0
+    ],
+    [
+     0.00043003357628595973,
+     0
+    ],
+    [
+     0.06496156720414814,
+     0
+    ],
+    [
+     0.2723062307823808,
+     0
+    ],
+    [
+     0.6623021643784492,
+     1
+    ]
+   ],
+   "actual": 58.0,
+   "median": 58.05,
+   "error": -0.04999999999999716,
+   "covered80": true,
+   "quantiles": [
+    54.327150203345184,
+    54.55120718148731,
+    55.30071504786467,
+    55.948097027254406,
+    56.95263567968529,
+    57.35716903369264,
+    57.736052765218346,
+    58.05,
+    58.302850137462386,
+    58.749619532676164,
+    59.093055789364236,
+    59.5,
+    59.5,
+    59.5,
+    59.5
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2026-12-03",
+   "kind": "temperature_low",
+   "horizon": "morning",
+   "model_version": "2",
+   "model_fingerprint": "23df91f31ffa03fbb44d9d4538cc360ae056144bbc522a7ba91ff2e6b5f6bad4",
+   "issued_at": "2026-12-03T13:42:27.286239+00:00",
+   "snapshot_id": "2026-12-03T134227.286248Z-b73aa310",
+   "brier": 0.9514654671623305,
+   "market_brier": 0.7463943384394875,
+   "log_loss": 1.51836945522211,
+   "pairs": [
+    [
+     1.8058344556370898e-06,
+     0
+    ],
+    [
+     0.0012227838467308572,
+     0
+    ],
+    [
+     0.07307209533265174,
+     0
+    ],
+    [
+     0.2190687973774864,
+     1
+    ],
+    [
+     0.561409458171543,
+     0
+    ],
+    [
+     0.14522505943713238,
+     0
+    ]
+   ],
+   "actual": 51.0,
+   "median": 52.45,
+   "error": -1.4500000000000028,
+   "covered80": true,
+   "quantiles": [
+    48.37735159458239,
+    48.7174600081592,
+    49.20522255259945,
+    49.811843264916085,
+    50.910153997232115,
+    51.54191424487444,
+    52.01179416800821,
+    52.45,
+    52.69343546348782,
+    52.96854501811765,
+    53.24192778771272,
+    53.71307793344602,
+    53.90873316821931,
+    54.040874532398036,
+    54.07944890290405
+   ]
+  },
+  {
+   "city": "Seattle",
+   "date": "2026-12-03",
+   "kind": "temperature_low",
+   "horizon": "morning",
+   "model_version": "2",
+   "model_fingerprint": "23df91f31ffa03fbb44d9d4538cc360ae056144bbc522a7ba91ff2e6b5f6bad4",
+   "issued_at": "2026-12-03T13:42:27.286239+00:00",
+   "snapshot_id": "2026-12-03T134227.286248Z-b73aa310",
+   "brier": 0.9126417996893587,
+   "market_brier": 0.5767672110461307,
+   "log_loss": 1.3554294496569945,
+   "pairs": [
+    [
+     9.859802827238973e-05,
+     0
+    ],
+    [
+     0.00177721548953369,
+     0
+    ],
+    [
+     0.017378859254595307,
+     0
+    ],
+    [
+     0.13758897017160088,
+     0
+    ],
+    [
+     0.5853198141984779,
+     0
+    ],
+    [
+     0.2578365428575199,
+     1
+    ]
+   ],
+   "actual": 43.0,
+   "median": 41.875,
+   "error": 1.125,
+   "covered80": false,
+   "quantiles": [
+    37.88785784367258,
+    38.54929901115816,
+    39.600313830389396,
+    40.0805743712181,
+    40.81843283182923,
+    41.245611302548404,
+    41.51847107762089,
+    41.875,
+    42.075829837861484,
+    42.40785526505066,
+    42.626396962516225,
+    42.922070023097284,
+    43.25285944278906,
+    43.3,
+    43.3
    ]
   },
   {
@@ -911290,6 +912706,906 @@
     49.56003794178224,
     49.83281331663632
    ]
+  },
+  {
+   "city": "Chicago",
+   "date": "2026-12-03",
+   "kind": "temperature",
+   "horizon": "morning",
+   "model_version": "2",
+   "model_fingerprint": "a215f306a8c2636eaa184e5a7c7655247ccd0e1e1400b5c6f323e13d30c58aa4",
+   "issued_at": "2026-12-03T13:41:33.564727+00:00",
+   "snapshot_id": "2026-12-03T134133.564735Z-6799fcfe",
+   "brier": 1.48203670965481,
+   "market_brier": 0.3309458655562165,
+   "log_loss": 3.134541221728923,
+   "pairs": [
+    [
+     0.7145469405901073,
+     0
+    ],
+    [
+     0.2378855039208957,
+     0
+    ],
+    [
+     0.04351971514971675,
+     1
+    ],
+    [
+     0.003913235622710176,
+     0
+    ],
+    [
+     0.00013284965588777897,
+     0
+    ],
+    [
+     1.7550606823402148e-06,
+     0
+    ]
+   ],
+   "actual": 59.0,
+   "median": 55.462500000000006,
+   "error": 3.5374999999999943,
+   "covered80": false,
+   "quantiles": [
+    51.86706603982102,
+    52.06974488032158,
+    52.36151686782036,
+    52.69488672479831,
+    53.44274870522644,
+    54.26276725545044,
+    54.92622091376819,
+    55.462500000000006,
+    55.95128326113037,
+    56.37725779394091,
+    57.22102425671562,
+    57.89764249949161,
+    58.428911627725576,
+    59.30566386547894,
+    59.853489030628104
+   ]
+  },
+  {
+   "city": "Minneapolis",
+   "date": "2026-12-03",
+   "kind": "temperature",
+   "horizon": "morning",
+   "model_version": "2",
+   "model_fingerprint": "a215f306a8c2636eaa184e5a7c7655247ccd0e1e1400b5c6f323e13d30c58aa4",
+   "issued_at": "2026-12-03T13:41:33.564727+00:00",
+   "snapshot_id": "2026-12-03T134133.564735Z-6799fcfe",
+   "brier": 0.845406523329304,
+   "market_brier": 0.820885623915927,
+   "log_loss": 1.1191220727806876,
+   "pairs": [
+    [
+     0.6240749455159734,
+     0
+    ],
+    [
+     0.3265663703137437,
+     1
+    ],
+    [
+     0.049235321657065345,
+     0
+    ],
+    [
+     0.0001233590625555614,
+     0
+    ],
+    [
+     3.450660868153932e-09,
+     0
+    ],
+    [
+     1.1102230246251565e-15,
+     0
+    ]
+   ],
+   "actual": 48.0,
+   "median": 46.6625,
+   "error": 1.3374999999999986,
+   "covered80": true,
+   "quantiles": [
+    42.75769623004395,
+    42.9411252739964,
+    43.25160518476175,
+    43.78672550453171,
+    44.691206690240115,
+    45.549931378235776,
+    46.155987898351455,
+    46.6625,
+    47.37348453009753,
+    47.8989913056727,
+    48.48508608906971,
+    49.08905476630006,
+    49.48940916731955,
+    49.98483585989567,
+    50.241077304566986
+   ]
+  },
+  {
+   "city": "Dallas",
+   "date": "2026-12-03",
+   "kind": "temperature",
+   "horizon": "morning",
+   "model_version": "2",
+   "model_fingerprint": "a215f306a8c2636eaa184e5a7c7655247ccd0e1e1400b5c6f323e13d30c58aa4",
+   "issued_at": "2026-12-03T13:41:33.564727+00:00",
+   "snapshot_id": "2026-12-03T134133.564735Z-6799fcfe",
+   "brier": 0.41486737872242707,
+   "market_brier": 0.14300000000000002,
+   "log_loss": 0.8226994742360366,
+   "pairs": [
+    [
+     0.43924432390712836,
+     1
+    ],
+    [
+     0.2399323203336759,
+     0
+    ],
+    [
+     0.17108007550360604,
+     0
+    ],
+    [
+     0.10950156464912664,
+     0
+    ],
+    [
+     0.0399229963108495,
+     0
+    ],
+    [
+     0.0003187192956135565,
+     0
+    ]
+   ],
+   "actual": 66.0,
+   "median": 71.075,
+   "error": -5.075000000000003,
+   "covered80": false,
+   "quantiles": [
+    64.15980995181965,
+    64.39000394017539,
+    65.68960394436861,
+    66.87969323073557,
+    68.22296466047486,
+    69.25208803013236,
+    70.12858636924548,
+    71.075,
+    71.84050172600101,
+    72.67344719915496,
+    73.48480623901655,
+    75.50482220135234,
+    76.32638723729545,
+    76.86012684469878,
+    77.18848229248557
+   ]
+  },
+  {
+   "city": "Houston",
+   "date": "2026-12-03",
+   "kind": "temperature",
+   "horizon": "morning",
+   "model_version": "2",
+   "model_fingerprint": "a215f306a8c2636eaa184e5a7c7655247ccd0e1e1400b5c6f323e13d30c58aa4",
+   "issued_at": "2026-12-03T13:41:33.564727+00:00",
+   "snapshot_id": "2026-12-03T134133.564735Z-6799fcfe",
+   "brier": 0.6968630659482684,
+   "market_brier": 0.8301906640368177,
+   "log_loss": 1.343420907731976,
+   "pairs": [
+    [
+     0.10120791798287967,
+     0
+    ],
+    [
+     0.17474930159487487,
+     0
+    ],
+    [
+     0.2980702411737327,
+     0
+    ],
+    [
+     0.2609514491013183,
+     1
+    ],
+    [
+     0.14345353286731266,
+     0
+    ],
+    [
+     0.0215675572798818,
+     0
+    ]
+   ],
+   "actual": 81.0,
+   "median": 79.0,
+   "error": 2.0,
+   "covered80": true,
+   "quantiles": [
+    74.7,
+    74.7,
+    74.79692961691593,
+    75.48293355647749,
+    76.89581454379609,
+    77.69124315421992,
+    78.32457496863425,
+    79.0,
+    79.67542503136575,
+    80.40034303160316,
+    81.10418545620391,
+    82.23576601563734,
+    82.97574038613037,
+    83.52890384700179,
+    83.77131318786144
+   ]
+  },
+  {
+   "city": "Austin",
+   "date": "2026-12-03",
+   "kind": "temperature",
+   "horizon": "morning",
+   "model_version": "2",
+   "model_fingerprint": "a215f306a8c2636eaa184e5a7c7655247ccd0e1e1400b5c6f323e13d30c58aa4",
+   "issued_at": "2026-12-03T13:41:33.564727+00:00",
+   "snapshot_id": "2026-12-03T134133.564735Z-6799fcfe",
+   "brier": 1.112557418227652,
+   "market_brier": 1.2709418402777777,
+   "log_loss": 2.7136929540163575,
+   "pairs": [
+    [
+     0.16154161847124496,
+     0
+    ],
+    [
+     0.1914053398417719,
+     0
+    ],
+    [
+     0.3589754273139381,
+     0
+    ],
+    [
+     0.2216999575397799,
+     0
+    ],
+    [
+     0.0662915425008962,
+     1
+    ],
+    [
+     8.611433236893618e-05,
+     0
+    ]
+   ],
+   "actual": 84.0,
+   "median": 79.3625,
+   "error": 4.637500000000003,
+   "covered80": false,
+   "quantiles": [
+    73.31131636368016,
+    73.71592119409203,
+    74.48724203018412,
+    75.59554509713352,
+    77.06520892030561,
+    78.12978919320113,
+    78.8289999101043,
+    79.3625,
+    80.04628778203559,
+    80.41787133007382,
+    81.10673237261966,
+    81.99929145797464,
+    82.74389830994555,
+    83.30000717089332,
+    83.4921052046194
+   ]
+  },
+  {
+   "city": "San Antonio",
+   "date": "2026-12-03",
+   "kind": "temperature",
+   "horizon": "morning",
+   "model_version": "2",
+   "model_fingerprint": "a215f306a8c2636eaa184e5a7c7655247ccd0e1e1400b5c6f323e13d30c58aa4",
+   "issued_at": "2026-12-03T13:41:33.564727+00:00",
+   "snapshot_id": "2026-12-03T134133.564735Z-6799fcfe",
+   "brier": 1.0975342714548733,
+   "market_brier": 1.2871392136562207,
+   "log_loss": 2.3793193293122616,
+   "pairs": [
+    [
+     0.33398712322523577,
+     0
+    ],
+    [
+     0.3041258310363543,
+     0
+    ],
+    [
+     0.2648106411846375,
+     0
+    ],
+    [
+     0.09261359542037684,
+     1
+    ],
+    [
+     0.004425788058275315,
+     0
+    ],
+    [
+     3.702107512026931e-05,
+     0
+    ]
+   ],
+   "actual": 82.0,
+   "median": 78.55,
+   "error": 3.450000000000003,
+   "covered80": false,
+   "quantiles": [
+    73.12233293179148,
+    73.65973326194967,
+    75.01323876891395,
+    75.8069161657695,
+    76.71735628154204,
+    77.20271904094885,
+    78.0774060719195,
+    78.55,
+    79.30651118987757,
+    79.81418322389102,
+    80.403418152248,
+    81.47312892707744,
+    81.9326841804767,
+    82.6674578010612,
+    83.07190175496322
+   ]
+  },
+  {
+   "city": "Oklahoma City",
+   "date": "2026-12-03",
+   "kind": "temperature",
+   "horizon": "morning",
+   "model_version": "2",
+   "model_fingerprint": "a215f306a8c2636eaa184e5a7c7655247ccd0e1e1400b5c6f323e13d30c58aa4",
+   "issued_at": "2026-12-03T13:41:33.564727+00:00",
+   "snapshot_id": "2026-12-03T134133.564735Z-6799fcfe",
+   "brier": 1.012176893225705,
+   "market_brier": 0.6152874927400822,
+   "log_loss": 1.9815164825269178,
+   "pairs": [
+    [
+     0.13786001640502576,
+     1
+    ],
+    [
+     0.2742009069550707,
+     0
+    ],
+    [
+     0.4028171830172821,
+     0
+    ],
+    [
+     0.17714430900924805,
+     0
+    ],
+    [
+     0.007975925431180197,
+     0
+    ],
+    [
+     1.6591821931921658e-06,
+     0
+    ]
+   ],
+   "actual": 64.0,
+   "median": 67.975,
+   "error": -3.9749999999999943,
+   "covered80": false,
+   "quantiles": [
+    62.935286778609516,
+    63.608323341476826,
+    64.11064677401693,
+    65.06959197286587,
+    66.20643254506646,
+    66.88361581671997,
+    67.43485332328989,
+    67.975,
+    68.37346230163588,
+    68.8432312925381,
+    69.38935651724798,
+    70.13302294861758,
+    70.60315705346044,
+    71.18199004854057,
+    71.42536874399528
+   ]
+  },
+  {
+   "city": "New Orleans",
+   "date": "2026-12-03",
+   "kind": "temperature",
+   "horizon": "morning",
+   "model_version": "2",
+   "model_fingerprint": "a215f306a8c2636eaa184e5a7c7655247ccd0e1e1400b5c6f323e13d30c58aa4",
+   "issued_at": "2026-12-03T13:41:33.564727+00:00",
+   "snapshot_id": "2026-12-03T134133.564735Z-6799fcfe",
+   "brier": 1.0610889625592055,
+   "market_brier": 0.6957527942143328,
+   "log_loss": 2.4839098071239563,
+   "pairs": [
+    [
+     0.15355659632631996,
+     0
+    ],
+    [
+     0.19650515592138645,
+     0
+    ],
+    [
+     0.28772446226960147,
+     0
+    ],
+    [
+     0.2756343115320389,
+     0
+    ],
+    [
+     0.08341644497306888,
+     1
+    ],
+    [
+     0.003163028977584359,
+     0
+    ]
+   ],
+   "actual": 81.0,
+   "median": 76.7,
+   "error": 4.299999999999997,
+   "covered80": false,
+   "quantiles": [
+    70.42505267848897,
+    70.96977646032481,
+    71.91036450921278,
+    72.79202056066526,
+    74.11394818097374,
+    74.99739992538545,
+    76.00136013861905,
+    76.7,
+    77.24030154895317,
+    77.92758513733135,
+    78.62894782245118,
+    79.27397915713108,
+    80.11605063047665,
+    80.68929379453229,
+    81.01590655099892
+   ]
+  },
+  {
+   "city": "Denver",
+   "date": "2026-12-03",
+   "kind": "temperature",
+   "horizon": "morning",
+   "model_version": "2",
+   "model_fingerprint": "a215f306a8c2636eaa184e5a7c7655247ccd0e1e1400b5c6f323e13d30c58aa4",
+   "issued_at": "2026-12-03T13:41:33.564727+00:00",
+   "snapshot_id": "2026-12-03T134133.564735Z-6799fcfe",
+   "brier": 0.05478425816860941,
+   "market_brier": 0.14900621271750703,
+   "log_loss": 0.2075551310717384,
+   "pairs": [
+    [
+     0.0,
+     0
+    ],
+    [
+     0.8125684427690898,
+     1
+    ],
+    [
+     0.1274330603973851,
+     0
+    ],
+    [
+     0.0584121491454318,
+     0
+    ],
+    [
+     0.0015828646316052852,
+     0
+    ],
+    [
+     3.4830564880072856e-06,
+     0
+    ]
+   ],
+   "actual": 42.0,
+   "median": 41.2375,
+   "error": 0.7625000000000028,
+   "covered80": true,
+   "quantiles": [
+    40.5,
+    40.5,
+    40.5,
+    40.5,
+    40.63175038210412,
+    40.749571357330375,
+    40.89961896490734,
+    41.2375,
+    41.495148402549546,
+    41.90440913065041,
+    42.31230193122483,
+    43.80570944577218,
+    44.67354002621109,
+    45.33859069866168,
+    45.691645454335564
+   ]
+  },
+  {
+   "city": "Phoenix",
+   "date": "2026-12-03",
+   "kind": "temperature",
+   "horizon": "morning",
+   "model_version": "2",
+   "model_fingerprint": "a215f306a8c2636eaa184e5a7c7655247ccd0e1e1400b5c6f323e13d30c58aa4",
+   "issued_at": "2026-12-03T13:41:33.564727+00:00",
+   "snapshot_id": "2026-12-03T134133.564735Z-6799fcfe",
+   "brier": 1.4271057446452577,
+   "market_brier": 0.20232172470978446,
+   "log_loss": 3.27966861305495,
+   "pairs": [
+    [
+     0.6188486929015419,
+     0
+    ],
+    [
+     0.3435064370020865,
+     0
+    ],
+    [
+     0.03764072838659227,
+     1
+    ],
+    [
+     4.141709668337157e-06,
+     0
+    ],
+    [
+     1.1102230246251565e-13,
+     0
+    ],
+    [
+     0.0,
+     0
+    ]
+   ],
+   "actual": 67.0,
+   "median": 64.075,
+   "error": 2.924999999999997,
+   "covered80": false,
+   "quantiles": [
+    61.62754244369697,
+    61.827107923530896,
+    62.13703860952934,
+    62.453605450577655,
+    62.89066439212555,
+    63.2903526052345,
+    63.64299774635589,
+    64.075,
+    64.42371998886135,
+    64.82841654547197,
+    65.26627579660632,
+    65.83172822969429,
+    66.26974837355083,
+    66.82883183502432,
+    67.018334041197
+   ]
+  },
+  {
+   "city": "Las Vegas",
+   "date": "2026-12-03",
+   "kind": "temperature",
+   "horizon": "morning",
+   "model_version": "2",
+   "model_fingerprint": "a215f306a8c2636eaa184e5a7c7655247ccd0e1e1400b5c6f323e13d30c58aa4",
+   "issued_at": "2026-12-03T13:41:33.564727+00:00",
+   "snapshot_id": "2026-12-03T134133.564735Z-6799fcfe",
+   "brier": 0.4137035058337395,
+   "market_brier": 0.4187434783663763,
+   "log_loss": 0.7962868936866134,
+   "pairs": [
+    [
+     0.00042687086887438497,
+     0
+    ],
+    [
+     0.03616521777756794,
+     0
+    ],
+    [
+     0.19097047048503457,
+     0
+    ],
+    [
+     0.45100047165281987,
+     1
+    ],
+    [
+     0.267639799896506,
+     0
+    ],
+    [
+     0.0537971693191972,
+     0
+    ]
+   ],
+   "actual": 61.0,
+   "median": 60.837500000000006,
+   "error": 0.16249999999999432,
+   "covered80": true,
+   "quantiles": [
+    56.828342672801305,
+    57.18742815581376,
+    57.752586378229466,
+    58.400291893570255,
+    59.32579550277444,
+    59.95782860389028,
+    60.3436933541392,
+    60.837500000000006,
+    61.215110413790505,
+    61.57773591762537,
+    62.20976901874123,
+    62.81379638588424,
+    63.556395490749125,
+    64.16144775284229,
+    64.45120281738613
+   ]
+  },
+  {
+   "city": "Los Angeles",
+   "date": "2026-12-03",
+   "kind": "temperature",
+   "horizon": "morning",
+   "model_version": "2",
+   "model_fingerprint": "a215f306a8c2636eaa184e5a7c7655247ccd0e1e1400b5c6f323e13d30c58aa4",
+   "issued_at": "2026-12-03T13:41:33.564727+00:00",
+   "snapshot_id": "2026-12-03T134133.564735Z-6799fcfe",
+   "brier": 1.0501209918956425,
+   "market_brier": 1.226508030933968,
+   "log_loss": 2.1187015633710695,
+   "pairs": [
+    [
+     0.1853375390146077,
+     0
+    ],
+    [
+     0.3750994896226645,
+     0
+    ],
+    [
+     0.31780340091081993,
+     0
+    ],
+    [
+     0.1201875832012762,
+     1
+    ],
+    [
+     0.0015719506264032512,
+     0
+    ],
+    [
+     3.662422842776181e-08,
+     0
+    ]
+   ],
+   "actual": 70.0,
+   "median": 66.15,
+   "error": 3.8499999999999943,
+   "covered80": false,
+   "quantiles": [
+    62.41795787666867,
+    62.677857030214135,
+    63.39544052118049,
+    63.845898026327745,
+    64.61238600011416,
+    65.40287132169176,
+    65.73682712282317,
+    66.15,
+    66.72911516812087,
+    67.41818747187251,
+    67.85355629082986,
+    68.67978348935615,
+    69.1999367566999,
+    69.75954318668754,
+    69.98393068997098
+   ]
+  },
+  {
+   "city": "San Diego",
+   "date": "2026-12-03",
+   "kind": "temperature",
+   "horizon": "morning",
+   "model_version": "2",
+   "model_fingerprint": "a215f306a8c2636eaa184e5a7c7655247ccd0e1e1400b5c6f323e13d30c58aa4",
+   "issued_at": "2026-12-03T13:41:33.564727+00:00",
+   "snapshot_id": "2026-12-03T134133.564735Z-6799fcfe",
+   "brier": 1.2896718192086531,
+   "market_brier": 1.4246306798291675,
+   "log_loss": 5.356714995306356,
+   "pairs": [
+    [
+     0.1410964481844315,
+     0
+    ],
+    [
+     0.3257532163512906,
+     0
+    ],
+    [
+     0.3935379677474207,
+     0
+    ],
+    [
+     0.13485853293768335,
+     0
+    ],
+    [
+     0.004716373998348122,
+     1
+    ],
+    [
+     3.746078082567106e-05,
+     0
+    ]
+   ],
+   "actual": 71.0,
+   "median": 66.675,
+   "error": 4.325000000000003,
+   "covered80": false,
+   "quantiles": [
+    62.899912876660665,
+    63.238801141710425,
+    63.67417010322386,
+    64.15553459929008,
+    64.9937223647243,
+    65.49597097979328,
+    66.14710187303059,
+    66.675,
+    67.09766432869753,
+    67.4892185195309,
+    68.06162300011448,
+    68.78756138072539,
+    69.2548947036887,
+    69.71060886620137,
+    70.10948039626605
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2026-12-03",
+   "kind": "temperature",
+   "horizon": "morning",
+   "model_version": "2",
+   "model_fingerprint": "a215f306a8c2636eaa184e5a7c7655247ccd0e1e1400b5c6f323e13d30c58aa4",
+   "issued_at": "2026-12-03T13:41:33.564727+00:00",
+   "snapshot_id": "2026-12-03T134133.564735Z-6799fcfe",
+   "brier": 0.7655373971694124,
+   "market_brier": 0.20784450589277564,
+   "log_loss": 1.0303900498267298,
+   "pairs": [
+    [
+     0.0,
+     0
+    ],
+    [
+     0.0,
+     0
+    ],
+    [
+     0.5911613567343155,
+     0
+    ],
+    [
+     0.3568677372198228,
+     1
+    ],
+    [
+     0.04939541358559585,
+     0
+    ],
+    [
+     0.0025754924602658935,
+     0
+    ]
+   ],
+   "actual": 59.0,
+   "median": 58.1625,
+   "error": 0.8374999999999986,
+   "covered80": true,
+   "quantiles": [
+    56.7,
+    56.7,
+    56.7,
+    56.7,
+    56.866488232555035,
+    57.251738202186445,
+    57.56788625612483,
+    58.1625,
+    58.53272266022611,
+    58.95465508217048,
+    59.40722237689662,
+    59.81417214879251,
+    60.52814340532128,
+    61.23534322940684,
+    61.69890347830918
+   ]
+  },
+  {
+   "city": "Seattle",
+   "date": "2026-12-03",
+   "kind": "temperature",
+   "horizon": "morning",
+   "model_version": "2",
+   "model_fingerprint": "a215f306a8c2636eaa184e5a7c7655247ccd0e1e1400b5c6f323e13d30c58aa4",
+   "issued_at": "2026-12-03T13:41:33.564727+00:00",
+   "snapshot_id": "2026-12-03T134133.564735Z-6799fcfe",
+   "brier": 1.3972582002006155,
+   "market_brier": 0.9215466983938132,
+   "log_loss": 3.1617949761804254,
+   "pairs": [
+    [
+     0.0,
+     0
+    ],
+    [
+     0.5880816905820885,
+     0
+    ],
+    [
+     0.3664898684880933,
+     0
+    ],
+    [
+     0.04234965619154507,
+     1
+    ],
+    [
+     0.003019467388207686,
+     0
+    ],
+    [
+     5.931735006547978e-05,
+     0
+    ]
+   ],
+   "actual": 48.0,
+   "median": 45.2,
+   "error": 2.799999999999997,
+   "covered80": false,
+   "quantiles": [
+    44.1,
+    44.1,
+    44.1,
+    44.1,
+    44.359095050967944,
+    44.61205659511204,
+    45.01800187460187,
+    45.2,
+    45.54059291779875,
+    45.88165850948834,
+    46.257170575032916,
+    46.81928155896658,
+    47.36256660579073,
+    48.264447509653586,
+    48.75576733416411
+   ]
   }
  ],
  "adjustments": [
@@ -911304,8 +913620,8 @@
   }
  ],
  "verification_summary": {
-  "scored_snapshots": 18860,
-  "distinct_city_date_horizons": 18860,
+  "scored_snapshots": 18911,
+  "distinct_city_date_horizons": 18911,
   "min_group_dates": 33,
   "max_group_dates": 85,
   "independence": "Uncertainty should be estimated by date blocks, not bracket count."
